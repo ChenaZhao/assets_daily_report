@@ -3,7 +3,7 @@
   "model_id": "cn_v1",
   "contract_version": "0.8-candidate",
   "rule_version": "cn_v1_candidate_b_0_8",
-  "source_commit": "062c7b98d2318f7057bf3bd05f7e00b5befca18d",
+  "source_commit": "01b56d4c774cfce340e70eb0cd6242951469b152",
   "method_contract": {
     "ordinary_direction_formula": "component_direction_score = level_score",
     "side_score_role": "audit_only_zero_direction_weight",
@@ -169,19 +169,19 @@
   "run_type": "current_snapshot_history",
   "input_start_date": "2011-01-31",
   "state_start_date": "2020-01-31",
-  "end_date": "2026-10-31",
+  "end_date": "2026-11-30",
   "observation_period": {
     "convention": "each monthly source uses its final non-null observation within the calendar month; policy is daily rate data aggregated to its calendar month",
     "input_start": "2011-01-31",
-    "input_end": "2026-10-31"
+    "input_end": "2026-11-30"
   },
   "state_period": {
     "convention": "monthly month-end state index",
     "start": "2020-01-31",
-    "end": "2026-10-31"
+    "end": "2026-11-30"
   },
-  "as_of_cutoff": "2026-11-30",
-  "run_date": "2026-12-01",
+  "as_of_cutoff": "2026-12-01",
+  "run_date": "2026-12-02",
   "availability_convention": "current_snapshot_no_vintage",
   "data_policy": "current_snapshot_history_not_pit_or_true_vintage",
   "turning_event_ledger": {
@@ -217,9 +217,9 @@
     "proxy_kind": "daily_rate_change_not_official_announcement",
     "official_announcement_date_used": false
   },
-  "input_row_count": 190,
+  "input_row_count": 191,
   "component_column_count": 258,
-  "model_row_count": 82,
+  "model_row_count": 83,
   "first_eligible_periods": {
     "g1": "2020-04-30",
     "g2": "2020-01-31",
@@ -232,43 +232,43 @@
     "x1": "2020-01-31",
     "g1_full_form": "2020-09-30"
   },
-  "latest_date": "2026-10-31",
-  "latest_label": "cn_v1.growth_weak_inflation_low",
-  "latest_primary_label": "cn_v1.growth_weak_inflation_low",
+  "latest_date": "2026-11-30",
+  "latest_label": "cn_v1.data_insufficient",
+  "latest_primary_label": "cn_v1.data_insufficient",
   "reader_source": {
     "path": "/home/runner/work/_temp/cn_v0_model",
-    "as_of_date": "2026-11-30",
+    "as_of_date": "2026-12-01",
     "manifest": {
       "path": "manifest.json",
-      "sha256": "4573a38e94ee02b08eae1df1a42387143cd5cf3a2b9cd367a205a163699b8517",
-      "bytes": 1269
+      "sha256": "d9ece5d8268c14e01fa0457cc9422e83d9a93f43f482b9271dc06f0cfcfb1229",
+      "bytes": 1205
     },
     "model_output": {
       "path": "cn_v0_model_output.csv",
-      "sha256": "c680e78834cfea1dc24df476d2a7b5dfa22170373b660ef4e0fef43a92833fa5",
-      "bytes": 268980
+      "sha256": "0c2d9b1f4bc4e2f10a3ee9de2f62dd725bd4eb4cc87453c97f854236d4f2b69f",
+      "bytes": 270253
     }
   },
   "artifacts": {
     "input_panel": {
       "path": "cn_v1_input_panel.csv",
-      "sha256": "09174bb87d467fc17b0403c9f26e72adb05277fdbdd9fe01208cf9aeb6db6d31",
-      "bytes": 25116
+      "sha256": "6fadb1f1a5122f1e12c2bd3fca70fa83f04d6d41801e7374f51e2c5608014bb4",
+      "bytes": 25153
     },
     "component_panel": {
       "path": "cn_v1_component_panel.csv",
-      "sha256": "f35cd8c72bdfba0871a6744bbed536ddc327f39081857132b196139a1f2a9f38",
-      "bytes": 222217
+      "sha256": "54ef1ee82ec701779cc26f99bf5ec25be121a34ac18e3b6ad3e4f66665c79627",
+      "bytes": 223330
     },
     "model_output": {
       "path": "cn_v1_model_output.csv",
-      "sha256": "66ca1cdb84c72e60f2ee5684625e1bbf04feac521a4afeb2990fd4619a2585e5",
-      "bytes": 286095
+      "sha256": "ab2ee28b536bb19457c1ddcf34b3ea0d44555d5bf0e0a04fbbf23e2aaad63c01",
+      "bytes": 288003
     },
     "model_recent": {
       "path": "cn_v1_model_recent.csv",
-      "sha256": "eedabca402b1393ecc5640a8543d63b9e45ff0ce6fd854668d8fa9d25ece71fe",
-      "bytes": 47699
+      "sha256": "616e485e9c40d4ff3e4c6ffe3e0af8730b10a19f830d2ce920a09867228d1e02",
+      "bytes": 46018
     },
     "turning_event_ledger": {
       "path": "cn_v1_turning_event_ledger.csv",
@@ -282,13 +282,13 @@
     },
     "state_snapshot": {
       "path": "cn_v1_state.snapshot.json",
-      "sha256": "dfe4877f64e6e7f2661597fb1147d8e2957658f8b4213bdf38fc4332b8cf8f33",
-      "bytes": 1105458
+      "sha256": "716c15aaa135e86fe539862ba9573b5000f5997816d2dbddae537d4b6e922f8c",
+      "bytes": 1168920
     },
     "state_html": {
       "path": "cn_v1_state.html",
-      "sha256": "30a6b2aa4916b70b226fc89778a5c6eed6d86f3e55d3ae504bdbb169e5de7b22",
-      "bytes": 310873
+      "sha256": "afb8d5a4174c20a8fba4238bcc17507dc0723162dd23698e782ee0f5210203ee",
+      "bytes": 360229
     }
   }
 }
