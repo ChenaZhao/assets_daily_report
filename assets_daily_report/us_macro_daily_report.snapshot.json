@@ -1,7 +1,7 @@
 {
   "title": "美国宏观场景状态",
   "subtitle": "",
-  "run_time": "2026-12-02 10:03 北京时间",
+  "run_time": "2026-12-03 10:03 北京时间",
   "tabs": [
     {
       "key": "model_update",
@@ -13,14 +13,14 @@
     }
   ],
   "fingerprints": {
-    "explain": "e26a446286243068658d41176c0974545d3a403ec90d1cd994b36408def2de45",
-    "model_update": "5abe77138a7d5d873dd6e57699eb10ac8168355e05c0b96f33a2ea1192774f0c"
+    "explain": "469b710a47a6d4f1e189ca85d3df278471cc7b22f6c64880247d447cf45a48e0",
+    "model_update": "6927ce394b1e4ec7c73b2454901100560b497cff817ff2ac29f477163e07fe1d"
   },
   "explain": {
     "title": "美国宏观场景状态-解释层",
     "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
     "observation_month": "2026-10",
-    "data_cutoff_time": "2026-12-02",
+    "data_cutoff_time": "2026-12-03",
     "layers": [
       {
         "title": "一、宏观状态",
@@ -2052,7 +2052,7 @@
         "title": "美国宏观场景状态-解释层",
         "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
         "observation_month": "2026-08",
-        "data_cutoff_time": "2026-12-02",
+        "data_cutoff_time": "2026-12-03",
         "layers": [
           {
             "title": "一、宏观状态",
@@ -4002,7 +4002,7 @@
         "title": "美国宏观场景状态-解释层",
         "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
         "observation_month": "2026-09",
-        "data_cutoff_time": "2026-12-02",
+        "data_cutoff_time": "2026-12-03",
         "layers": [
           {
             "title": "一、宏观状态",
@@ -5981,7 +5981,7 @@
         "title": "美国宏观场景状态-解释层",
         "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
         "observation_month": "2026-10",
-        "data_cutoff_time": "2026-12-02",
+        "data_cutoff_time": "2026-12-03",
         "layers": [
           {
             "title": "一、宏观状态",
@@ -8001,11 +8001,11 @@
   "model_update": {
     "title": "美国模型更新轨迹",
     "subtitle": "最近三个目标月的运行日状态轨迹；保留状态变化与证据成熟节点，并始终补上最新运行状态。",
-    "generated_at": "2026-12-02T02:03:29.212872+00:00",
+    "generated_at": "2026-12-03T02:03:16.010667+00:00",
     "as_of_range": {
       "start": "2026-04-01",
-      "end": "2026-12-02",
-      "run_count": 196
+      "end": "2026-12-03",
+      "run_count": 197
     },
     "target_months": [
       {
@@ -15911,12 +15911,454 @@
               }
             ],
             "comparison_anchor_replayed": false
+          },
+          {
+            "id": "2026-08__2026-12-03",
+            "as_of": "2026-12-03",
+            "target_month": "2026-08",
+            "comparison_as_of": "2026-12-02",
+            "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
+            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"fc091e1c0b2de842cf570b25627acd08be8a3eb8\", \"git_dirty\": true}",
+            "comparison_provenance": {
+              "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
+              "git_dirty": true,
+              "data_sources": [
+                {
+                  "source": "label_path:nber_recession_monthly.csv",
+                  "exists": false,
+                  "sha256": ""
+                },
+                {
+                  "source": "macro_data_path:tcode_all_versions.csv",
+                  "exists": true,
+                  "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c"
+                },
+                {
+                  "source": "path:ES1_A_00_0_R_Index.csv",
+                  "exists": true,
+                  "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912"
+                },
+                {
+                  "source": "path:SFR1_A_00_0_R_Comdty.csv",
+                  "exists": true,
+                  "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417"
+                },
+                {
+                  "source": "path:TY1_A_00_0_R_Comdty.csv",
+                  "exists": true,
+                  "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c"
+                }
+              ]
+            },
+            "comparison_provenance_changes": {
+              "status": "changed",
+              "code_changed": true,
+              "git_commit_before": "01b56d4c774cfce340e70eb0cd6242951469b152",
+              "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
+              "git_dirty_before": true,
+              "git_dirty": true,
+              "data_source_changes": [
+                {
+                  "source": "macro_data_path:tcode_all_versions.csv",
+                  "before_sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15",
+                  "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c",
+                  "before_exists": true,
+                  "exists": true
+                },
+                {
+                  "source": "path:ES1_A_00_0_R_Index.csv",
+                  "before_sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c",
+                  "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912",
+                  "before_exists": true,
+                  "exists": true
+                },
+                {
+                  "source": "path:SFR1_A_00_0_R_Comdty.csv",
+                  "before_sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569",
+                  "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417",
+                  "before_exists": true,
+                  "exists": true
+                },
+                {
+                  "source": "path:TY1_A_00_0_R_Comdty.csv",
+                  "before_sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd",
+                  "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c",
+                  "before_exists": true,
+                  "exists": true
+                }
+              ]
+            },
+            "comparison_status": "comparable",
+            "kind": "stable_latest",
+            "states": {
+              "gmm": {
+                "state": "stagflation",
+                "display": "滞胀",
+                "css_class": "stagflation",
+                "confidence": "0.28",
+                "coverage": "104/104",
+                "distribution": [
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2777777778,
+                    "score_text": "27.8%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.2555555556,
+                    "score_text": "25.6%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2333333333,
+                    "score_text": "23.3%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2333333333,
+                    "score_text": "23.3%",
+                    "css_class": "heating_up"
+                  }
+                ],
+                "support": ""
+              },
+              "rule_based": {
+                "state": "slow_growth",
+                "display": "放缓",
+                "css_class": "slow_growth",
+                "confidence": "",
+                "coverage": "10/10",
+                "distribution": [
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 1.0,
+                    "score_text": "100.0%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.0,
+                    "score_text": "0.0%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.0,
+                    "score_text": "0.0%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.0,
+                    "score_text": "0.0%",
+                    "css_class": "stagflation"
+                  }
+                ],
+                "support": ""
+              },
+              "sa_alex_full": {
+                "state": "heating_up",
+                "display": "过热",
+                "css_class": "heating_up",
+                "confidence": "0.48",
+                "coverage": "5/5",
+                "distribution": [
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.4760203794,
+                    "score_text": "47.6%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2944437305,
+                    "score_text": "29.4%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.1299540968,
+                    "score_text": "13.0%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.0995817933,
+                    "score_text": "10.0%",
+                    "css_class": "stagflation"
+                  }
+                ],
+                "support": ""
+              },
+              "consensus": {
+                "state": "no_consensus",
+                "display": "分歧",
+                "css_class": "no_consensus",
+                "confidence": "",
+                "coverage": "",
+                "distribution": [
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.46183655079999997,
+                    "score_text": "46.2%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.23645123756666667,
+                    "score_text": "23.6%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.17592568793333332,
+                    "score_text": "17.6%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.1257865237,
+                    "score_text": "12.6%",
+                    "css_class": "stagflation"
+                  }
+                ],
+                "support": "最高支持：放缓 0.46"
+              }
+            },
+            "evidence": {
+              "mature": true,
+              "gmm_ready": true,
+              "rule_based_ready": true,
+              "sa_alex_full_ready": true,
+              "counts": {
+                "gmm": {
+                  "available": 104,
+                  "total": 104
+                },
+                "rule_based": {
+                  "available": 10,
+                  "total": 10
+                },
+                "sa_alex_full": {
+                  "available": 5,
+                  "total": 5
+                }
+              }
+            },
+            "milestones": [],
+            "reason_type": "近期稳定",
+            "reason": "本次较上一轨迹事件未出现结论变化，保留为最新状态。",
+            "gmm_boundary": true,
+            "input_change_models": [
+              {
+                "model_key": "gmm",
+                "model_label": "GMM",
+                "state_before": "滞胀",
+                "state_after": "滞胀",
+                "state_changed": false,
+                "has_previous": true,
+                "comparison_status": "comparable",
+                "coverage_before": "104/104",
+                "coverage": "104/104",
+                "candidates_before": [
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2777777778,
+                    "score_text": "27.8%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.2555555556,
+                    "score_text": "25.6%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2333333333,
+                    "score_text": "23.3%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2333333333,
+                    "score_text": "23.3%",
+                    "css_class": "heating_up"
+                  }
+                ],
+                "candidates": [
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2777777778,
+                    "score_text": "27.8%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.2555555556,
+                    "score_text": "25.6%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2333333333,
+                    "score_text": "23.3%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2333333333,
+                    "score_text": "23.3%",
+                    "css_class": "heating_up"
+                  }
+                ],
+                "probability_changed": false,
+                "input_comparison_available": true,
+                "change_counts": {
+                  "coverage_added": 0,
+                  "input_added": 0,
+                  "input_revised": 0
+                },
+                "coverage_only_factors": [],
+                "changes": []
+              },
+              {
+                "model_key": "rule_based",
+                "model_label": "Rule-Based",
+                "state_before": "放缓",
+                "state_after": "放缓",
+                "state_changed": false,
+                "has_previous": true,
+                "comparison_status": "comparable",
+                "coverage_before": "10/10",
+                "coverage": "10/10",
+                "candidates_before": [],
+                "candidates": [],
+                "probability_changed": false,
+                "input_comparison_available": true,
+                "change_counts": {
+                  "coverage_added": 0,
+                  "input_added": 0,
+                  "input_revised": 0
+                },
+                "coverage_only_factors": [],
+                "changes": []
+              },
+              {
+                "model_key": "sa_alex_full",
+                "model_label": "Sa/Alex Full",
+                "state_before": "过热",
+                "state_after": "过热",
+                "state_changed": false,
+                "has_previous": true,
+                "comparison_status": "comparable",
+                "coverage_before": "5/5",
+                "coverage": "5/5",
+                "candidates_before": [
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.4760203794,
+                    "score_text": "47.6%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2944437305,
+                    "score_text": "29.4%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.1299540968,
+                    "score_text": "13.0%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.0995817933,
+                    "score_text": "10.0%",
+                    "css_class": "stagflation"
+                  }
+                ],
+                "candidates": [
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.4760203794,
+                    "score_text": "47.6%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2944437305,
+                    "score_text": "29.4%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.1299540968,
+                    "score_text": "13.0%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.0995817933,
+                    "score_text": "10.0%",
+                    "css_class": "stagflation"
+                  }
+                ],
+                "probability_changed": false,
+                "input_comparison_available": true,
+                "change_counts": {
+                  "coverage_added": 0,
+                  "input_added": 0,
+                  "input_revised": 0
+                },
+                "coverage_only_factors": [],
+                "changes": []
+              }
+            ],
+            "comparison_anchor_replayed": false
           }
         ],
-        "default_event_id": "2026-08__2026-12-02",
+        "default_event_id": "2026-08__2026-12-03",
         "eligibility_note": "",
         "lifecycle": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "state": "分歧",
           "state_css_class": "no_consensus",
           "evidence_mature": true,
@@ -17277,7 +17719,7 @@
           "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}"
         },
         "latest_comparison_source": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "inputs": [
             {
               "model_key": "gmm",
@@ -18578,7 +19020,7 @@
           },
           "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
           "comparison_provenance": {
-            "git_commit": "01b56d4c774cfce340e70eb0cd6242951469b152",
+            "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
             "git_dirty": true,
             "data_sources": [
               {
@@ -18589,26 +19031,26 @@
               {
                 "source": "macro_data_path:tcode_all_versions.csv",
                 "exists": true,
-                "sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15"
+                "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c"
               },
               {
                 "source": "path:ES1_A_00_0_R_Index.csv",
                 "exists": true,
-                "sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c"
+                "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912"
               },
               {
                 "source": "path:SFR1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569"
+                "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417"
               },
               {
                 "source": "path:TY1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd"
+                "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c"
               }
             ]
           },
-          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}"
+          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"fc091e1c0b2de842cf570b25627acd08be8a3eb8\", \"git_dirty\": true}"
         }
       },
       "2026-09": {
@@ -23761,12 +24203,454 @@
               }
             ],
             "comparison_anchor_replayed": false
+          },
+          {
+            "id": "2026-09__2026-12-03",
+            "as_of": "2026-12-03",
+            "target_month": "2026-09",
+            "comparison_as_of": "2026-12-02",
+            "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
+            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"fc091e1c0b2de842cf570b25627acd08be8a3eb8\", \"git_dirty\": true}",
+            "comparison_provenance": {
+              "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
+              "git_dirty": true,
+              "data_sources": [
+                {
+                  "source": "label_path:nber_recession_monthly.csv",
+                  "exists": false,
+                  "sha256": ""
+                },
+                {
+                  "source": "macro_data_path:tcode_all_versions.csv",
+                  "exists": true,
+                  "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c"
+                },
+                {
+                  "source": "path:ES1_A_00_0_R_Index.csv",
+                  "exists": true,
+                  "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912"
+                },
+                {
+                  "source": "path:SFR1_A_00_0_R_Comdty.csv",
+                  "exists": true,
+                  "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417"
+                },
+                {
+                  "source": "path:TY1_A_00_0_R_Comdty.csv",
+                  "exists": true,
+                  "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c"
+                }
+              ]
+            },
+            "comparison_provenance_changes": {
+              "status": "changed",
+              "code_changed": true,
+              "git_commit_before": "01b56d4c774cfce340e70eb0cd6242951469b152",
+              "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
+              "git_dirty_before": true,
+              "git_dirty": true,
+              "data_source_changes": [
+                {
+                  "source": "macro_data_path:tcode_all_versions.csv",
+                  "before_sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15",
+                  "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c",
+                  "before_exists": true,
+                  "exists": true
+                },
+                {
+                  "source": "path:ES1_A_00_0_R_Index.csv",
+                  "before_sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c",
+                  "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912",
+                  "before_exists": true,
+                  "exists": true
+                },
+                {
+                  "source": "path:SFR1_A_00_0_R_Comdty.csv",
+                  "before_sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569",
+                  "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417",
+                  "before_exists": true,
+                  "exists": true
+                },
+                {
+                  "source": "path:TY1_A_00_0_R_Comdty.csv",
+                  "before_sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd",
+                  "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c",
+                  "before_exists": true,
+                  "exists": true
+                }
+              ]
+            },
+            "comparison_status": "comparable",
+            "kind": "stable_latest",
+            "states": {
+              "gmm": {
+                "state": "slow_growth",
+                "display": "放缓",
+                "css_class": "slow_growth",
+                "confidence": "0.27",
+                "coverage": "104/104",
+                "distribution": [
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.2727272727,
+                    "score_text": "27.3%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2727272727,
+                    "score_text": "27.3%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2454545455,
+                    "score_text": "24.5%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2090909091,
+                    "score_text": "20.9%",
+                    "css_class": "heating_up"
+                  }
+                ],
+                "support": ""
+              },
+              "rule_based": {
+                "state": "heating_up",
+                "display": "过热",
+                "css_class": "heating_up",
+                "confidence": "",
+                "coverage": "10/10",
+                "distribution": [
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 1.0,
+                    "score_text": "100.0%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.0,
+                    "score_text": "0.0%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.0,
+                    "score_text": "0.0%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.0,
+                    "score_text": "0.0%",
+                    "css_class": "stagflation"
+                  }
+                ],
+                "support": ""
+              },
+              "sa_alex_full": {
+                "state": "stagflation",
+                "display": "滞胀",
+                "css_class": "stagflation",
+                "confidence": "0.38",
+                "coverage": "5/5",
+                "distribution": [
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.3849852495,
+                    "score_text": "38.5%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2601281385,
+                    "score_text": "26.0%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.1791890658,
+                    "score_text": "17.9%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.1756975462,
+                    "score_text": "17.6%",
+                    "css_class": "slow_growth"
+                  }
+                ],
+                "support": ""
+              },
+              "consensus": {
+                "state": "no_consensus",
+                "display": "分歧",
+                "css_class": "no_consensus",
+                "confidence": "",
+                "coverage": "",
+                "distribution": [
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.48973968253333333,
+                    "score_text": "49.0%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2192375074,
+                    "score_text": "21.9%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.14947493963333333,
+                    "score_text": "14.9%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.14154787043333333,
+                    "score_text": "14.2%",
+                    "css_class": "goldilocks"
+                  }
+                ],
+                "support": "最高支持：过热 0.49"
+              }
+            },
+            "evidence": {
+              "mature": true,
+              "gmm_ready": true,
+              "rule_based_ready": true,
+              "sa_alex_full_ready": true,
+              "counts": {
+                "gmm": {
+                  "available": 104,
+                  "total": 104
+                },
+                "rule_based": {
+                  "available": 10,
+                  "total": 10
+                },
+                "sa_alex_full": {
+                  "available": 5,
+                  "total": 5
+                }
+              }
+            },
+            "milestones": [],
+            "reason_type": "近期稳定",
+            "reason": "本次较上一轨迹事件未出现结论变化，保留为最新状态。",
+            "gmm_boundary": true,
+            "input_change_models": [
+              {
+                "model_key": "gmm",
+                "model_label": "GMM",
+                "state_before": "放缓",
+                "state_after": "放缓",
+                "state_changed": false,
+                "has_previous": true,
+                "comparison_status": "comparable",
+                "coverage_before": "104/104",
+                "coverage": "104/104",
+                "candidates_before": [
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.2727272727,
+                    "score_text": "27.3%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2727272727,
+                    "score_text": "27.3%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2454545455,
+                    "score_text": "24.5%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2090909091,
+                    "score_text": "20.9%",
+                    "css_class": "heating_up"
+                  }
+                ],
+                "candidates": [
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.2727272727,
+                    "score_text": "27.3%",
+                    "css_class": "slow_growth"
+                  },
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.2727272727,
+                    "score_text": "27.3%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.2454545455,
+                    "score_text": "24.5%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2090909091,
+                    "score_text": "20.9%",
+                    "css_class": "heating_up"
+                  }
+                ],
+                "probability_changed": false,
+                "input_comparison_available": true,
+                "change_counts": {
+                  "coverage_added": 0,
+                  "input_added": 0,
+                  "input_revised": 0
+                },
+                "coverage_only_factors": [],
+                "changes": []
+              },
+              {
+                "model_key": "rule_based",
+                "model_label": "Rule-Based",
+                "state_before": "过热",
+                "state_after": "过热",
+                "state_changed": false,
+                "has_previous": true,
+                "comparison_status": "comparable",
+                "coverage_before": "10/10",
+                "coverage": "10/10",
+                "candidates_before": [],
+                "candidates": [],
+                "probability_changed": false,
+                "input_comparison_available": true,
+                "change_counts": {
+                  "coverage_added": 0,
+                  "input_added": 0,
+                  "input_revised": 0
+                },
+                "coverage_only_factors": [],
+                "changes": []
+              },
+              {
+                "model_key": "sa_alex_full",
+                "model_label": "Sa/Alex Full",
+                "state_before": "滞胀",
+                "state_after": "滞胀",
+                "state_changed": false,
+                "has_previous": true,
+                "comparison_status": "comparable",
+                "coverage_before": "5/5",
+                "coverage": "5/5",
+                "candidates_before": [
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.3849852495,
+                    "score_text": "38.5%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2601281385,
+                    "score_text": "26.0%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.1791890658,
+                    "score_text": "17.9%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.1756975462,
+                    "score_text": "17.6%",
+                    "css_class": "slow_growth"
+                  }
+                ],
+                "candidates": [
+                  {
+                    "state": "stagflation",
+                    "display": "滞胀",
+                    "score": 0.3849852495,
+                    "score_text": "38.5%",
+                    "css_class": "stagflation"
+                  },
+                  {
+                    "state": "heating_up",
+                    "display": "过热",
+                    "score": 0.2601281385,
+                    "score_text": "26.0%",
+                    "css_class": "heating_up"
+                  },
+                  {
+                    "state": "goldilocks",
+                    "display": "温和",
+                    "score": 0.1791890658,
+                    "score_text": "17.9%",
+                    "css_class": "goldilocks"
+                  },
+                  {
+                    "state": "slow_growth",
+                    "display": "放缓",
+                    "score": 0.1756975462,
+                    "score_text": "17.6%",
+                    "css_class": "slow_growth"
+                  }
+                ],
+                "probability_changed": false,
+                "input_comparison_available": true,
+                "change_counts": {
+                  "coverage_added": 0,
+                  "input_added": 0,
+                  "input_revised": 0
+                },
+                "coverage_only_factors": [],
+                "changes": []
+              }
+            ],
+            "comparison_anchor_replayed": false
           }
         ],
-        "default_event_id": "2026-09__2026-12-02",
+        "default_event_id": "2026-09__2026-12-03",
         "eligibility_note": "",
         "lifecycle": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "state": "分歧",
           "state_css_class": "no_consensus",
           "evidence_mature": true,
@@ -25127,7 +26011,7 @@
           "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}"
         },
         "latest_comparison_source": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "inputs": [
             {
               "model_key": "gmm",
@@ -26428,7 +27312,7 @@
           },
           "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
           "comparison_provenance": {
-            "git_commit": "01b56d4c774cfce340e70eb0cd6242951469b152",
+            "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
             "git_dirty": true,
             "data_sources": [
               {
@@ -26439,26 +27323,26 @@
               {
                 "source": "macro_data_path:tcode_all_versions.csv",
                 "exists": true,
-                "sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15"
+                "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c"
               },
               {
                 "source": "path:ES1_A_00_0_R_Index.csv",
                 "exists": true,
-                "sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c"
+                "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912"
               },
               {
                 "source": "path:SFR1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569"
+                "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417"
               },
               {
                 "source": "path:TY1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd"
+                "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c"
               }
             ]
           },
-          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}"
+          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"fc091e1c0b2de842cf570b25627acd08be8a3eb8\", \"git_dirty\": true}"
         }
       },
       "2026-10": {
@@ -28160,14 +29044,14 @@
             "comparison_anchor_replayed": false
           },
           {
-            "id": "2026-10__2026-12-02",
-            "as_of": "2026-12-02",
+            "id": "2026-10__2026-12-03",
+            "as_of": "2026-12-03",
             "target_month": "2026-10",
             "comparison_as_of": "2026-11-26",
             "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
-            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}",
+            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"fc091e1c0b2de842cf570b25627acd08be8a3eb8\", \"git_dirty\": true}",
             "comparison_provenance": {
-              "git_commit": "01b56d4c774cfce340e70eb0cd6242951469b152",
+              "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
               "git_dirty": true,
               "data_sources": [
                 {
@@ -28178,22 +29062,22 @@
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "exists": true,
-                  "sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15"
+                  "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c"
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "exists": true,
-                  "sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c"
+                  "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912"
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569"
+                  "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417"
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd"
+                  "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c"
                 }
               ]
             },
@@ -28201,35 +29085,35 @@
               "status": "changed",
               "code_changed": true,
               "git_commit_before": "445c06cb115d9d2b67296dbcd8d94f8731e95ae2",
-              "git_commit": "01b56d4c774cfce340e70eb0cd6242951469b152",
+              "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
               "git_dirty_before": true,
               "git_dirty": true,
               "data_source_changes": [
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "before_sha256": "e8b9b1b842f03beac7d4892410c99813f9a63a11edb934be1323eb1695c6c54a",
-                  "sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15",
+                  "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "before_sha256": "7235a4fa4be225a2bf00da046a4cc71e0a87222f6a454cb88dfabad8ddfe29d5",
-                  "sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c",
+                  "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "before_sha256": "6fe82e513e71e2eb859d62d26872962d895fcbcaf24947e8414c159426dfd2e4",
-                  "sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569",
+                  "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "before_sha256": "3abc4bec2cd45db5b2e731d5b9ab3451096ed54ad907cc94e259c985f69fab83",
-                  "sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd",
+                  "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c",
                   "before_exists": true,
                   "exists": true
                 }
@@ -28501,7 +29385,7 @@
                     "group": "招聘需求",
                     "change_type": "added",
                     "change_type_label": "新增指标",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "333",
                     "before_period": "2026-09",
                     "after": "214",
@@ -28513,7 +29397,7 @@
                     "group": "招聘需求",
                     "change_type": "added",
                     "change_type_label": "新增指标",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "0.0356",
                     "before_period": "2026-09",
                     "after": "0.0364",
@@ -28525,7 +29409,7 @@
                     "group": "资产估值",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "0.0067",
                     "before_period": "2026-10",
                     "after": "-0.0129",
@@ -28537,7 +29421,7 @@
                     "group": "资产估值",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "-0.0035",
                     "before_period": "2026-10",
                     "after": "-0.0058",
@@ -28549,7 +29433,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "-0.0013",
                     "before_period": "2026-10",
                     "after": "-0.0012",
@@ -28561,7 +29445,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "-0.0007",
                     "before_period": "2026-10",
                     "after": "-0.0008",
@@ -28573,7 +29457,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-02",
+                    "changed_as_of": "2026-12-03",
                     "before": "0.0049",
                     "before_period": "2026-10",
                     "after": "0.0048",
@@ -28687,10 +29571,10 @@
             "comparison_anchor_replayed": false
           }
         ],
-        "default_event_id": "2026-10__2026-12-02",
+        "default_event_id": "2026-10__2026-12-03",
         "eligibility_note": "",
         "lifecycle": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "state": "分歧",
           "state_css_class": "no_consensus",
           "evidence_mature": true,
@@ -30041,7 +30925,7 @@
           "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"e8b9b1b842f03beac7d4892410c99813f9a63a11edb934be1323eb1695c6c54a\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"7235a4fa4be225a2bf00da046a4cc71e0a87222f6a454cb88dfabad8ddfe29d5\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"6fe82e513e71e2eb859d62d26872962d895fcbcaf24947e8414c159426dfd2e4\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"3abc4bec2cd45db5b2e731d5b9ab3451096ed54ad907cc94e259c985f69fab83\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"445c06cb115d9d2b67296dbcd8d94f8731e95ae2\", \"git_dirty\": true}"
         },
         "latest_comparison_source": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "inputs": [
             {
               "model_key": "gmm",
@@ -31047,7 +31931,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": 0.4810425182228335,
+              "value": 0.4810425182228336,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -31128,7 +32012,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": 0.4810425182228335,
+              "value": 0.4810425182228336,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -31334,7 +32218,7 @@
           },
           "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
           "comparison_provenance": {
-            "git_commit": "01b56d4c774cfce340e70eb0cd6242951469b152",
+            "git_commit": "fc091e1c0b2de842cf570b25627acd08be8a3eb8",
             "git_dirty": true,
             "data_sources": [
               {
@@ -31345,26 +32229,26 @@
               {
                 "source": "macro_data_path:tcode_all_versions.csv",
                 "exists": true,
-                "sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15"
+                "sha256": "05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c"
               },
               {
                 "source": "path:ES1_A_00_0_R_Index.csv",
                 "exists": true,
-                "sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c"
+                "sha256": "f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912"
               },
               {
                 "source": "path:SFR1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569"
+                "sha256": "3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417"
               },
               {
                 "source": "path:TY1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd"
+                "sha256": "67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c"
               }
             ]
           },
-          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}"
+          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"05b1fcdacf72346f71ace0317c83bf6cdffe0f858644c246706954cc5b17087c\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"f29c87cba858022e8d6a055fe3bfa0c66685c4125d48ff4706fe4962d4e07912\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3a9014d360fc58c55dfb3898f46012380e10e42c0c117983bad07ed43ffe8417\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"67b482b030fb44e2d8362d1bd3fc232d19129113ed76330b0cb281c37a1fa68c\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"fc091e1c0b2de842cf570b25627acd08be8a3eb8\", \"git_dirty\": true}"
         }
       }
     }
