@@ -1,7 +1,7 @@
 {
   "title": "美国宏观场景状态",
   "subtitle": "",
-  "run_time": "2026-12-15 10:03 北京时间",
+  "run_time": "2026-12-16 10:03 北京时间",
   "tabs": [
     {
       "key": "model_update",
@@ -13,14 +13,14 @@
     }
   ],
   "fingerprints": {
-    "explain": "a4b4f5445876df6899cd331932c4701dcb0c8d2bb105811d07ff568283c331fa",
-    "model_update": "9761707c27609c93d0b141a672ab219c33834d779c0bda810e9dde3def0363da"
+    "explain": "0512c718c559fca3e863bf3d36f63f3073849f567835d22ee6ce54363cb1bc0f",
+    "model_update": "11d724356cc123e394fb7635f15c34ae7934bd8db2127bee90bd51412ed9340d"
   },
   "explain": {
     "title": "美国宏观场景状态-解释层",
     "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
     "observation_month": "2026-11",
-    "data_cutoff_time": "2026-12-15",
+    "data_cutoff_time": "2026-12-16",
     "layers": [
       {
         "title": "一、宏观状态",
@@ -65,8 +65,8 @@
       {
         "name": "通胀",
         "label": "压力偏高",
-        "score": "0.70",
-        "coverage": "3/5",
+        "score": "0.75",
+        "coverage": "4/5",
         "status_class": "high",
         "trend": [
           0.057,
@@ -76,10 +76,10 @@
           1.153,
           0.763,
           0.652,
-          0.769,
-          1.016,
-          1.109,
-          0.702
+          0.77,
+          1.017,
+          1.111,
+          0.75
         ]
       },
       {
@@ -557,13 +557,13 @@
       {
         "name": "通胀",
         "semantics": "越高 = 主通胀与成本压力越强；通胀动量不参与主读数",
-        "score": "0.70",
+        "score": "0.75",
         "label": "压力偏高",
-        "coverage": "3/5",
+        "coverage": "4/5",
         "status_class": "high",
-        "delta_text": "较上月 ↓ -0.41",
+        "delta_text": "较上月 ↓ -0.36",
         "delta_direction": "down",
-        "driver_note": "较上月：边际走弱；主要变化来自5Y breakeven 通胀预期、油价压力、核心 CPI 通胀率。",
+        "driver_note": "较上月：边际走弱；主要变化来自PPI 成本压力、5Y breakeven 通胀预期、油价压力。",
         "is_transmission_layer": false,
         "rows": [
           {
@@ -720,8 +720,8 @@
             "group": "成本压力",
             "indicator": "PPI 成本压力",
             "code": "WPSFD49207",
-            "latest": "288.52",
-            "latest_direction": "flat",
+            "latest": "283.70",
+            "latest_direction": "down",
             "trend": [
               264.837,
               267.162,
@@ -729,20 +729,21 @@
               276.189,
               282.691,
               278.253,
-              277.448,
-              279.557,
-              286.903,
-              288.52
+              277.467,
+              279.61,
+              286.981,
+              288.786,
+              283.701
             ],
-            "score": "NA",
-            "score_direction": "flat",
-            "state": "当月暂缺",
-            "visible_date": "2026-10-31 / 2026-11-13",
+            "score": "1.15",
+            "score_direction": "down",
+            "state": "压力高",
+            "visible_date": "2026-11-30 / 2026-12-15",
             "type": "主指标",
-            "status_class": "neutral",
-            "missing": true,
-            "latest_change_detail": "288.52 前月 288.52 · → +0.00",
-            "score_change_detail": "NA",
+            "status_class": "high",
+            "missing": false,
+            "latest_change_detail": "283.70 前月 288.79 · ↓ -5.08",
+            "score_change_detail": "1.15 较上月 ↓ -0.80",
             "logic": "观察上游和中间投入成本是否向通胀传导。",
             "include_in_dimension_score": "是",
             "transform_rule": "log_yoy",
@@ -1903,8 +1904,8 @@
             "维度": "通胀",
             "分组": "成本压力",
             "指标": "PPI 成本压力",
-            "最新值变化": "288.52 前月 288.52 · → +0.00",
-            "规则分变化": "NA"
+            "最新值变化": "283.70 前月 288.79 · ↓ -5.08",
+            "规则分变化": "1.15 较上月 ↓ -0.80"
           },
           {
             "维度": "通胀",
@@ -2089,12 +2090,6 @@
             "处理": "当月值发布/进入 explain 明细后自动读入。"
           },
           {
-            "维度": "通胀",
-            "指标": "PPI 成本压力",
-            "状态": "当月值暂缺",
-            "处理": "当月值发布/进入 explain 明细后自动读入。"
-          },
-          {
             "维度": "地产",
             "指标": "新屋销售",
             "状态": "当月值暂缺",
@@ -2147,7 +2142,7 @@
         "title": "美国宏观场景状态-解释层",
         "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
         "observation_month": "2026-09",
-        "data_cutoff_time": "2026-12-15",
+        "data_cutoff_time": "2026-12-16",
         "layers": [
           {
             "title": "一、宏观状态",
@@ -2203,10 +2198,10 @@
               1.153,
               0.763,
               0.652,
-              0.769,
-              1.016,
-              1.109,
-              0.702
+              0.77,
+              1.017,
+              1.111,
+              0.75
             ]
           },
           {
@@ -2832,7 +2827,7 @@
                 "group": "成本压力",
                 "indicator": "PPI 成本压力",
                 "code": "WPSFD49207",
-                "latest": "286.90",
+                "latest": "286.98",
                 "latest_direction": "up",
                 "trend": [
                   264.837,
@@ -2841,19 +2836,19 @@
                   276.189,
                   282.691,
                   278.253,
-                  277.448,
-                  279.557,
-                  286.903
+                  277.467,
+                  279.61,
+                  286.981
                 ],
-                "score": "1.65",
+                "score": "1.66",
                 "score_direction": "up",
                 "state": "压力高",
-                "visible_date": "2026-09-30 / 2026-11-13",
+                "visible_date": "2026-09-30 / 2026-12-15",
                 "type": "主指标",
                 "status_class": "high",
                 "missing": false,
-                "latest_change_detail": "286.90 前月 279.56 · ↑ +7.35",
-                "score_change_detail": "1.65 较上月 ↑ +0.53",
+                "latest_change_detail": "286.98 前月 279.61 · ↑ +7.37",
+                "score_change_detail": "1.66 较上月 ↑ +0.53",
                 "logic": "观察上游和中间投入成本是否向通胀传导。",
                 "include_in_dimension_score": "是",
                 "transform_rule": "log_yoy",
@@ -3987,8 +3982,8 @@
                 "维度": "通胀",
                 "分组": "成本压力",
                 "指标": "PPI 成本压力",
-                "最新值变化": "286.90 前月 279.56 · ↑ +7.35",
-                "规则分变化": "1.65 较上月 ↑ +0.53"
+                "最新值变化": "286.98 前月 279.61 · ↑ +7.37",
+                "规则分变化": "1.66 较上月 ↑ +0.53"
               },
               {
                 "维度": "通胀",
@@ -4127,7 +4122,7 @@
         "title": "美国宏观场景状态-解释层",
         "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
         "observation_month": "2026-10",
-        "data_cutoff_time": "2026-12-15",
+        "data_cutoff_time": "2026-12-16",
         "layers": [
           {
             "title": "一、宏观状态",
@@ -4183,10 +4178,10 @@
               1.153,
               0.763,
               0.652,
-              0.769,
-              1.016,
-              1.109,
-              0.702
+              0.77,
+              1.017,
+              1.111,
+              0.75
             ]
           },
           {
@@ -4668,7 +4663,7 @@
             "status_class": "high",
             "delta_text": "较上月 ↑ +0.09",
             "delta_direction": "up",
-            "driver_note": "较上月：边际走强；主要变化来自油价压力、PPI 成本压力、5Y breakeven 通胀预期。",
+            "driver_note": "较上月：边际走强；主要变化来自PPI 成本压力、油价压力、5Y breakeven 通胀预期。",
             "is_transmission_layer": false,
             "rows": [
               {
@@ -4824,7 +4819,7 @@
                 "group": "成本压力",
                 "indicator": "PPI 成本压力",
                 "code": "WPSFD49207",
-                "latest": "288.52",
+                "latest": "288.79",
                 "latest_direction": "up",
                 "trend": [
                   264.837,
@@ -4833,20 +4828,20 @@
                   276.189,
                   282.691,
                   278.253,
-                  277.448,
-                  279.557,
-                  286.903,
-                  288.52
+                  277.467,
+                  279.61,
+                  286.981,
+                  288.786
                 ],
-                "score": "1.93",
+                "score": "1.96",
                 "score_direction": "up",
                 "state": "压力高",
-                "visible_date": "2026-10-31 / 2026-11-13",
+                "visible_date": "2026-10-31 / 2026-12-15",
                 "type": "主指标",
                 "status_class": "high",
                 "missing": false,
-                "latest_change_detail": "288.52 前月 286.90 · ↑ +1.62",
-                "score_change_detail": "1.93 较上月 ↑ +0.28",
+                "latest_change_detail": "288.79 前月 286.98 · ↑ +1.81",
+                "score_change_detail": "1.96 较上月 ↑ +0.30",
                 "logic": "观察上游和中间投入成本是否向通胀传导。",
                 "include_in_dimension_score": "是",
                 "transform_rule": "log_yoy",
@@ -5995,8 +5990,8 @@
                 "维度": "通胀",
                 "分组": "成本压力",
                 "指标": "PPI 成本压力",
-                "最新值变化": "288.52 前月 286.90 · ↑ +1.62",
-                "规则分变化": "1.93 较上月 ↑ +0.28"
+                "最新值变化": "288.79 前月 286.98 · ↑ +1.81",
+                "规则分变化": "1.96 较上月 ↑ +0.30"
               },
               {
                 "维度": "通胀",
@@ -6141,7 +6136,7 @@
         "title": "美国宏观场景状态-解释层",
         "subtitle": "31 行指标展示：18 个主评分指标 + 13 个补充观察指标。维度分数 = 主评分指标的方向z-score在维度内按预设权重加权平均（增长、就业、地产、市场风险等权，通胀对 CPI / 核心 CPI / PCE 权重更高）",
         "observation_month": "2026-11",
-        "data_cutoff_time": "2026-12-15",
+        "data_cutoff_time": "2026-12-16",
         "layers": [
           {
             "title": "一、宏观状态",
@@ -6186,8 +6181,8 @@
           {
             "name": "通胀",
             "label": "压力偏高",
-            "score": "0.70",
-            "coverage": "3/5",
+            "score": "0.75",
+            "coverage": "4/5",
             "status_class": "high",
             "trend": [
               0.057,
@@ -6197,10 +6192,10 @@
               1.153,
               0.763,
               0.652,
-              0.769,
-              1.016,
-              1.109,
-              0.702
+              0.77,
+              1.017,
+              1.111,
+              0.75
             ]
           },
           {
@@ -6678,13 +6673,13 @@
           {
             "name": "通胀",
             "semantics": "越高 = 主通胀与成本压力越强；通胀动量不参与主读数",
-            "score": "0.70",
+            "score": "0.75",
             "label": "压力偏高",
-            "coverage": "3/5",
+            "coverage": "4/5",
             "status_class": "high",
-            "delta_text": "较上月 ↓ -0.41",
+            "delta_text": "较上月 ↓ -0.36",
             "delta_direction": "down",
-            "driver_note": "较上月：边际走弱；主要变化来自5Y breakeven 通胀预期、油价压力、核心 CPI 通胀率。",
+            "driver_note": "较上月：边际走弱；主要变化来自PPI 成本压力、5Y breakeven 通胀预期、油价压力。",
             "is_transmission_layer": false,
             "rows": [
               {
@@ -6841,8 +6836,8 @@
                 "group": "成本压力",
                 "indicator": "PPI 成本压力",
                 "code": "WPSFD49207",
-                "latest": "288.52",
-                "latest_direction": "flat",
+                "latest": "283.70",
+                "latest_direction": "down",
                 "trend": [
                   264.837,
                   267.162,
@@ -6850,20 +6845,21 @@
                   276.189,
                   282.691,
                   278.253,
-                  277.448,
-                  279.557,
-                  286.903,
-                  288.52
+                  277.467,
+                  279.61,
+                  286.981,
+                  288.786,
+                  283.701
                 ],
-                "score": "NA",
-                "score_direction": "flat",
-                "state": "当月暂缺",
-                "visible_date": "2026-10-31 / 2026-11-13",
+                "score": "1.15",
+                "score_direction": "down",
+                "state": "压力高",
+                "visible_date": "2026-11-30 / 2026-12-15",
                 "type": "主指标",
-                "status_class": "neutral",
-                "missing": true,
-                "latest_change_detail": "288.52 前月 288.52 · → +0.00",
-                "score_change_detail": "NA",
+                "status_class": "high",
+                "missing": false,
+                "latest_change_detail": "283.70 前月 288.79 · ↓ -5.08",
+                "score_change_detail": "1.15 较上月 ↓ -0.80",
                 "logic": "观察上游和中间投入成本是否向通胀传导。",
                 "include_in_dimension_score": "是",
                 "transform_rule": "log_yoy",
@@ -8024,8 +8020,8 @@
                 "维度": "通胀",
                 "分组": "成本压力",
                 "指标": "PPI 成本压力",
-                "最新值变化": "288.52 前月 288.52 · → +0.00",
-                "规则分变化": "NA"
+                "最新值变化": "283.70 前月 288.79 · ↓ -5.08",
+                "规则分变化": "1.15 较上月 ↓ -0.80"
               },
               {
                 "维度": "通胀",
@@ -8210,12 +8206,6 @@
                 "处理": "当月值发布/进入 explain 明细后自动读入。"
               },
               {
-                "维度": "通胀",
-                "指标": "PPI 成本压力",
-                "状态": "当月值暂缺",
-                "处理": "当月值发布/进入 explain 明细后自动读入。"
-              },
-              {
                 "维度": "地产",
                 "指标": "新屋销售",
                 "状态": "当月值暂缺",
@@ -8256,11 +8246,11 @@
   "model_update": {
     "title": "美国模型更新轨迹",
     "subtitle": "最近三个目标月的运行日状态轨迹；保留状态变化与证据成熟节点，并始终补上最新运行状态。",
-    "generated_at": "2026-12-15T02:03:12.524259+00:00",
+    "generated_at": "2026-12-16T02:03:07.515567+00:00",
     "as_of_range": {
       "start": "2026-04-01",
-      "end": "2026-12-15",
-      "run_count": 209
+      "end": "2026-12-16",
+      "run_count": 210
     },
     "target_months": [
       {
@@ -13447,14 +13437,14 @@
             "comparison_anchor_replayed": false
           },
           {
-            "id": "2026-09__2026-12-15",
-            "as_of": "2026-12-15",
+            "id": "2026-09__2026-12-16",
+            "as_of": "2026-12-16",
             "target_month": "2026-09",
             "comparison_as_of": "2026-12-02",
             "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
-            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}",
+            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"05f77e83acb8a067a16b7dfb882653d68c63c48a\", \"git_dirty\": true}",
             "comparison_provenance": {
-              "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+              "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
               "git_dirty": true,
               "data_sources": [
                 {
@@ -13465,22 +13455,22 @@
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "exists": true,
-                  "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3"
+                  "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3"
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "exists": true,
-                  "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff"
+                  "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7"
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698"
+                  "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d"
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9"
+                  "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac"
                 }
               ]
             },
@@ -13488,35 +13478,35 @@
               "status": "changed",
               "code_changed": true,
               "git_commit_before": "01b56d4c774cfce340e70eb0cd6242951469b152",
-              "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+              "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
               "git_dirty_before": true,
               "git_dirty": true,
               "data_source_changes": [
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "before_sha256": "0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15",
-                  "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3",
+                  "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "before_sha256": "54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c",
-                  "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff",
+                  "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "before_sha256": "3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569",
-                  "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698",
+                  "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "before_sha256": "2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd",
-                  "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9",
+                  "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac",
                   "before_exists": true,
                   "exists": true
                 }
@@ -13611,28 +13601,28 @@
                   {
                     "state": "stagflation",
                     "display": "滞胀",
-                    "score": 0.4953109504,
+                    "score": 0.495219807449522,
                     "score_text": "49.5%",
                     "css_class": "stagflation"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.2663834784,
+                    "score": 0.266440116626644,
                     "score_text": "26.6%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.1500938708,
+                    "score": 0.15013513301501352,
                     "score_text": "15.0%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.0882117004,
+                    "score": 0.0882049429088205,
                     "score_text": "8.8%",
                     "css_class": "heating_up"
                   }
@@ -13649,28 +13639,28 @@
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.43191962340691825,
+                    "score": 0.43191737090985843,
                     "score_text": "43.2%",
                     "css_class": "heating_up"
                   },
                   {
                     "state": "stagflation",
                     "display": "滞胀",
-                    "score": 0.25944327277610063,
+                    "score": 0.25941289179260796,
                     "score_text": "25.9%",
                     "css_class": "stagflation"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.18313411544276734,
+                    "score": 0.18315299485164868,
                     "score_text": "18.3%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.12550298837421384,
+                    "score": 0.125516742445885,
                     "score_text": "12.6%",
                     "css_class": "goldilocks"
                   }
@@ -13778,7 +13768,7 @@
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 20
+                  "input_revised": 25
                 },
                 "coverage_only_factors": [],
                 "changes": [
@@ -13788,11 +13778,23 @@
                     "group": "消费信贷",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0298",
                     "before_period": "2026-09",
                     "after": "0.0099",
                     "change_text": "0.0298(202609) -> 0.0099"
+                  },
+                  {
+                    "factor": "PPICMM",
+                    "description": "PPI核心材料",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0084",
+                    "before_period": "2026-09",
+                    "after": "-0.0241",
+                    "change_text": "-0.0084(202609) -> -0.0241"
                   },
                   {
                     "factor": "USTRADE",
@@ -13800,7 +13802,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0008",
                     "before_period": "2026-09",
                     "after": "0.0001",
@@ -13812,11 +13814,23 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0046",
                     "before_period": "2026-09",
                     "after": "-0.0039",
                     "change_text": "-0.0046(202609) -> -0.0039"
+                  },
+                  {
+                    "factor": "WPSID62",
+                    "description": "PPI中间能源品",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "0.0512",
+                    "before_period": "2026-09",
+                    "after": "0.0519",
+                    "change_text": "0.0512(202609) -> 0.0519"
                   },
                   {
                     "factor": "CES3000000008",
@@ -13824,7 +13838,7 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.003",
                     "before_period": "2026-09",
                     "after": "-0.0023",
@@ -13836,7 +13850,7 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0043",
                     "before_period": "2026-09",
                     "after": "-0.0048",
@@ -13848,7 +13862,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0671",
                     "before_period": "2026-09",
                     "after": "0.0676",
@@ -13860,7 +13874,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0002",
                     "before_period": "2026-09",
                     "after": "-0.0002",
@@ -13872,7 +13886,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0004",
                     "before_period": "2026-09",
                     "after": "0",
@@ -13884,7 +13898,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0013",
                     "before_period": "2026-09",
                     "after": "0.001",
@@ -13896,7 +13910,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0019",
                     "before_period": "2026-09",
                     "after": "0.0017",
@@ -13908,7 +13922,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0197",
                     "before_period": "2026-09",
                     "after": "0.02",
@@ -13920,11 +13934,35 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0008",
                     "before_period": "2026-09",
                     "after": "0.0011",
                     "change_text": "0.0008(202609) -> 0.0011"
+                  },
+                  {
+                    "factor": "WPSID61",
+                    "description": "PPI中间材料",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "0.0057",
+                    "before_period": "2026-09",
+                    "after": "0.0059",
+                    "change_text": "0.0057(202609) -> 0.0059"
+                  },
+                  {
+                    "factor": "WPSFD49502",
+                    "description": "PPI成品资本设备",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "0.0251",
+                    "before_period": "2026-09",
+                    "after": "0.0249",
+                    "change_text": "0.0251(202609) -> 0.0249"
                   },
                   {
                     "factor": "MANEMP",
@@ -13932,7 +13970,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.001",
                     "before_period": "2026-09",
                     "after": "0.0012",
@@ -13944,7 +13982,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0011",
                     "before_period": "2026-09",
                     "after": "0.0013",
@@ -13956,7 +13994,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0015",
                     "before_period": "2026-09",
                     "after": "-0.0014",
@@ -13968,7 +14006,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0087",
                     "before_period": "2026-09",
                     "after": "0.0088",
@@ -13980,11 +14018,23 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0004",
                     "before_period": "2026-09",
                     "after": "-0.0004",
                     "change_text": "-0.0004(202609) -> -0.0004"
+                  },
+                  {
+                    "factor": "WPSFD49207",
+                    "description": "PPI成品消费品",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "0.0184",
+                    "before_period": "2026-09",
+                    "after": "0.0183",
+                    "change_text": "0.0184(202609) -> 0.0183"
                   },
                   {
                     "factor": "REALLN",
@@ -13992,7 +14042,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0003",
                     "before_period": "2026-09",
                     "after": "-0.0004",
@@ -14004,7 +14054,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0061",
                     "before_period": "2026-09",
                     "after": "-0.0061",
@@ -14016,7 +14066,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0006",
                     "before_period": "2026-09",
                     "after": "-0.0006",
@@ -14041,7 +14091,7 @@
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 6
+                  "input_revised": 9
                 },
                 "coverage_only_factors": [],
                 "changes": [
@@ -14051,7 +14101,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0414",
                     "before_period": "2026-09",
                     "after": "-0.1023",
@@ -14063,7 +14113,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.3506",
                     "before_period": "2026-09",
                     "after": "0.3027",
@@ -14075,7 +14125,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0006",
                     "before_period": "2026-09",
                     "after": "-0.0484",
@@ -14087,7 +14137,7 @@
                     "group": "增长-需求订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.1732",
                     "before_period": "2026-09",
                     "after": "0.1753",
@@ -14099,7 +14149,7 @@
                     "group": "增长-需求订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.3103",
                     "before_period": "2026-09",
                     "after": "0.311",
@@ -14111,11 +14161,47 @@
                     "group": "增长-需求订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0843",
                     "before_period": "2026-09",
                     "after": "0.085",
                     "change_text": "0.0843(202609) -> 0.085"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE",
+                    "description": "通胀-压力",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "1.0153",
+                    "before_period": "2026-09",
+                    "after": "1.015",
+                    "change_text": "1.0153(202609) -> 1.015"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
+                    "description": "通胀压力长周期信号",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "1.2973",
+                    "before_period": "2026-09",
+                    "after": "1.2975",
+                    "change_text": "1.2973(202609) -> 1.2975"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
+                    "description": "通胀压力短周期信号",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "3.1426",
+                    "before_period": "2026-09",
+                    "after": "3.1427",
+                    "change_text": "3.1426(202609) -> 3.1427"
                   }
                 ]
               },
@@ -14163,28 +14249,28 @@
                   {
                     "state": "stagflation",
                     "display": "滞胀",
-                    "score": 0.4953109504,
+                    "score": 0.495219807449522,
                     "score_text": "49.5%",
                     "css_class": "stagflation"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.2663834784,
+                    "score": 0.266440116626644,
                     "score_text": "26.6%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.1500938708,
+                    "score": 0.15013513301501352,
                     "score_text": "15.0%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.0882117004,
+                    "score": 0.0882049429088205,
                     "score_text": "8.8%",
                     "css_class": "heating_up"
                   }
@@ -14194,7 +14280,7 @@
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 2
+                  "input_revised": 4
                 },
                 "coverage_only_factors": [],
                 "changes": [
@@ -14204,7 +14290,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.2772",
                     "before_period": "2026-09",
                     "after": "0.1335",
@@ -14216,11 +14302,35 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0414",
                     "before_period": "2026-09",
                     "after": "-0.1023",
                     "change_text": "0.0414(202609) -> -0.1023"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE",
+                    "description": "通胀-压力",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "1.0153",
+                    "before_period": "2026-09",
+                    "after": "1.015",
+                    "change_text": "1.0153(202609) -> 1.015"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_DIFF_12M",
+                    "description": "通胀压力12个月变化",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "0.9842",
+                    "before_period": "2026-09",
+                    "after": "0.9839",
+                    "change_text": "0.9842(202609) -> 0.9839"
                   }
                 ]
               }
@@ -14228,10 +14338,10 @@
             "comparison_anchor_replayed": false
           }
         ],
-        "default_event_id": "2026-09__2026-12-15",
+        "default_event_id": "2026-09__2026-12-16",
         "eligibility_note": "",
         "lifecycle": {
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "state": "分歧",
           "state_css_class": "no_consensus",
           "evidence_mature": true,
@@ -15592,7 +15702,7 @@
           "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"0063131c6dfa520d148885795bf5b45eadd67f3d9ab22f1260dee476526b3c15\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"54db52a3175e886f25a1174daa2c3660efe0bf408c8a308783462e524fbff74c\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"3ca4de14713e68c638409b1e93843799f7183d1ba4e4570368ca48393af46569\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"2f1dd6f87e419e60f5f3ca448bc575de6662267c3509a2bd7460f08eee08bebd\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"01b56d4c774cfce340e70eb0cd6242951469b152\", \"git_dirty\": true}"
         },
         "latest_comparison_source": {
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "inputs": [
             {
               "model_key": "gmm",
@@ -16256,7 +16366,7 @@
               "factor": "PPICMM",
               "description": "PPI核心材料",
               "group": "成本压力",
-              "value": -0.0083824744554625,
+              "value": -0.0240707990469601,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16490,7 +16600,7 @@
               "factor": "WPSFD49207",
               "description": "PPI成品消费品",
               "group": "成本压力",
-              "value": 0.0183652929728284,
+              "value": 0.0183264684753234,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16499,7 +16609,7 @@
               "factor": "WPSFD49502",
               "description": "PPI成品资本设备",
               "group": "成本压力",
-              "value": 0.0251148768982947,
+              "value": 0.0249390394362336,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16508,7 +16618,7 @@
               "factor": "WPSID61",
               "description": "PPI中间材料",
               "group": "成本压力",
-              "value": 0.0056766221620971,
+              "value": 0.0058680336872827,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16517,7 +16627,7 @@
               "factor": "WPSID62",
               "description": "PPI中间能源品",
               "group": "成本压力",
-              "value": 0.0512020865585611,
+              "value": 0.0519014975914089,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16589,7 +16699,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": 1.0152838454565178,
+              "value": 1.0149886441649223,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16598,7 +16708,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": 1.2973441580168927,
+              "value": 1.2974974929359946,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16607,7 +16717,7 @@
               "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
               "description": "通胀压力短周期信号",
               "group": "通胀-压力",
-              "value": 3.1425965571724093,
+              "value": 3.142749892091511,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16670,7 +16780,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": 1.0152838454565178,
+              "value": 1.0149886441649223,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16679,7 +16789,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": 1.2973441580168927,
+              "value": 1.2974974929359946,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16688,7 +16798,7 @@
               "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
               "description": "通胀压力短周期信号",
               "group": "通胀-压力",
-              "value": 3.1425965571724093,
+              "value": 3.142749892091511,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16724,7 +16834,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": 1.0152838454565178,
+              "value": 1.0149886441649223,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16733,7 +16843,7 @@
               "factor": "INFLATION_PRESSURE_DIFF_12M",
               "description": "通胀压力12个月变化",
               "group": "通胀-压力",
-              "value": 0.9842086719711116,
+              "value": 0.9839134706795162,
               "last_valid": "2026-09",
               "used_in_run": true
             },
@@ -16893,7 +17003,7 @@
           },
           "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
           "comparison_provenance": {
-            "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+            "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
             "git_dirty": true,
             "data_sources": [
               {
@@ -16904,26 +17014,26 @@
               {
                 "source": "macro_data_path:tcode_all_versions.csv",
                 "exists": true,
-                "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3"
+                "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3"
               },
               {
                 "source": "path:ES1_A_00_0_R_Index.csv",
                 "exists": true,
-                "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff"
+                "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7"
               },
               {
                 "source": "path:SFR1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698"
+                "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d"
               },
               {
                 "source": "path:TY1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9"
+                "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac"
               }
             ]
           },
-          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}"
+          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"05f77e83acb8a067a16b7dfb882653d68c63c48a\", \"git_dirty\": true}"
         }
       },
       "2026-10": {
@@ -18625,14 +18735,14 @@
             "comparison_anchor_replayed": false
           },
           {
-            "id": "2026-10__2026-12-15",
-            "as_of": "2026-12-15",
+            "id": "2026-10__2026-12-16",
+            "as_of": "2026-12-16",
             "target_month": "2026-10",
             "comparison_as_of": "2026-11-26",
             "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
-            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}",
+            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"05f77e83acb8a067a16b7dfb882653d68c63c48a\", \"git_dirty\": true}",
             "comparison_provenance": {
-              "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+              "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
               "git_dirty": true,
               "data_sources": [
                 {
@@ -18643,22 +18753,22 @@
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "exists": true,
-                  "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3"
+                  "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3"
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "exists": true,
-                  "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff"
+                  "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7"
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698"
+                  "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d"
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9"
+                  "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac"
                 }
               ]
             },
@@ -18666,35 +18776,35 @@
               "status": "changed",
               "code_changed": true,
               "git_commit_before": "445c06cb115d9d2b67296dbcd8d94f8731e95ae2",
-              "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+              "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
               "git_dirty_before": true,
               "git_dirty": true,
               "data_source_changes": [
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "before_sha256": "e8b9b1b842f03beac7d4892410c99813f9a63a11edb934be1323eb1695c6c54a",
-                  "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3",
+                  "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "before_sha256": "7235a4fa4be225a2bf00da046a4cc71e0a87222f6a454cb88dfabad8ddfe29d5",
-                  "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff",
+                  "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "before_sha256": "6fe82e513e71e2eb859d62d26872962d895fcbcaf24947e8414c159426dfd2e4",
-                  "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698",
+                  "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "before_sha256": "3abc4bec2cd45db5b2e731d5b9ab3451096ed54ad907cc94e259c985f69fab83",
-                  "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9",
+                  "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac",
                   "before_exists": true,
                   "exists": true
                 }
@@ -18789,22 +18899,22 @@
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.5825304429,
-                    "score_text": "58.3%",
+                    "score": 0.582397724,
+                    "score_text": "58.2%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.2862226797,
+                    "score": 0.28604719,
                     "score_text": "28.6%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.1312468774,
-                    "score_text": "13.1%",
+                    "score": 0.131555086,
+                    "score_text": "13.2%",
                     "css_class": "heating_up"
                   },
                   {
@@ -18827,21 +18937,21 @@
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.42470134009523813,
+                    "score": 0.4248040762952381,
                     "score_text": "42.5%",
                     "css_class": "heating_up"
                   },
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.2930779131901099,
+                    "score": 0.29303367355677656,
                     "score_text": "29.3%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.24192770641868133,
+                    "score": 0.24186920985201465,
                     "score_text": "24.2%",
                     "css_class": "slow_growth"
                   },
@@ -18956,7 +19066,7 @@
                 "change_counts": {
                   "coverage_added": 5,
                   "input_added": 4,
-                  "input_revised": 25
+                  "input_revised": 30
                 },
                 "coverage_only_factors": [
                   {
@@ -18972,7 +19082,7 @@
                     "group": "招聘需求",
                     "change_type": "added",
                     "change_type_label": "新增指标",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "333",
                     "before_period": "2026-09",
                     "after": "214",
@@ -18984,7 +19094,7 @@
                     "group": "消费信贷",
                     "change_type": "added",
                     "change_type_label": "新增指标",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0298",
                     "before_period": "2026-09",
                     "after": "-0.6806",
@@ -18996,7 +19106,7 @@
                     "group": "招聘需求",
                     "change_type": "added",
                     "change_type_label": "新增指标",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0356",
                     "before_period": "2026-09",
                     "after": "0.0364",
@@ -19008,7 +19118,7 @@
                     "group": "信贷条件",
                     "change_type": "added",
                     "change_type_label": "新增指标",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0004",
                     "before_period": "2026-09",
                     "after": "-0.0005",
@@ -19020,11 +19130,23 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "41.8",
                     "before_period": "2026-10",
                     "after": "41.9",
                     "change_text": "41.8(202610) -> 41.9"
+                  },
+                  {
+                    "factor": "WPSID62",
+                    "description": "PPI中间能源品",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0919",
+                    "before_period": "2026-10",
+                    "after": "-0.065",
+                    "change_text": "-0.0919(202610) -> -0.065"
                   },
                   {
                     "factor": "S&P PE ratio",
@@ -19032,11 +19154,23 @@
                     "group": "资产估值",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0067",
                     "before_period": "2026-10",
                     "after": "-0.0129",
                     "change_text": "0.0067(202610) -> -0.0129"
+                  },
+                  {
+                    "factor": "PPICMM",
+                    "description": "PPI核心材料",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0298",
+                    "before_period": "2026-10",
+                    "after": "-0.0167",
+                    "change_text": "-0.0298(202610) -> -0.0167"
                   },
                   {
                     "factor": "CES1021000001",
@@ -19044,7 +19178,7 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0009",
                     "before_period": "2026-10",
                     "after": "0.0026",
@@ -19056,7 +19190,7 @@
                     "group": "资产估值",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0035",
                     "before_period": "2026-10",
                     "after": "-0.0058",
@@ -19068,7 +19202,7 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0016",
                     "before_period": "2026-10",
                     "after": "0.0036",
@@ -19080,7 +19214,7 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0067",
                     "before_period": "2026-10",
                     "after": "0.0079",
@@ -19092,11 +19226,35 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0008",
                     "before_period": "2026-10",
                     "after": "-0.0002",
                     "change_text": "0.0008(202610) -> -0.0002"
+                  },
+                  {
+                    "factor": "WPSFD49502",
+                    "description": "PPI成品资本设备",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0281",
+                    "before_period": "2026-10",
+                    "after": "-0.0272",
+                    "change_text": "-0.0281(202610) -> -0.0272"
+                  },
+                  {
+                    "factor": "WPSID61",
+                    "description": "PPI中间材料",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0198",
+                    "before_period": "2026-10",
+                    "after": "-0.019",
+                    "change_text": "-0.0198(202610) -> -0.019"
                   },
                   {
                     "factor": "USTRADE",
@@ -19104,11 +19262,23 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0004",
                     "before_period": "2026-10",
                     "after": "-0.0002",
                     "change_text": "0.0004(202610) -> -0.0002"
+                  },
+                  {
+                    "factor": "WPSFD49207",
+                    "description": "PPI成品消费品",
+                    "group": "成本压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0203",
+                    "before_period": "2026-10",
+                    "after": "-0.0198",
+                    "change_text": "-0.0203(202610) -> -0.0198"
                   },
                   {
                     "factor": "ANDENOx",
@@ -19116,7 +19286,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0081",
                     "before_period": "2026-10",
                     "after": "0.0084",
@@ -19128,7 +19298,7 @@
                     "group": "工时与薪资",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0132",
                     "before_period": "2026-10",
                     "after": "0.0129",
@@ -19140,7 +19310,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0013",
                     "before_period": "2026-10",
                     "after": "-0.0011",
@@ -19152,7 +19322,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0011",
                     "before_period": "2026-10",
                     "after": "0.0009",
@@ -19164,7 +19334,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0013",
                     "before_period": "2026-10",
                     "after": "-0.0011",
@@ -19176,7 +19346,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0022",
                     "before_period": "2026-10",
                     "after": "0.0024",
@@ -19188,7 +19358,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.001",
                     "before_period": "2026-10",
                     "after": "0.0009",
@@ -19200,7 +19370,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0003",
                     "before_period": "2026-10",
                     "after": "0.0001",
@@ -19212,7 +19382,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0004",
                     "before_period": "2026-10",
                     "after": "-0.0005",
@@ -19224,7 +19394,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0008",
                     "before_period": "2026-10",
                     "after": "0.0009",
@@ -19236,7 +19406,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0007",
                     "before_period": "2026-10",
                     "after": "0.0008",
@@ -19248,7 +19418,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.008",
                     "before_period": "2026-10",
                     "after": "0.0081",
@@ -19260,7 +19430,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0015",
                     "before_period": "2026-10",
                     "after": "0.0016",
@@ -19272,7 +19442,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0007",
                     "before_period": "2026-10",
                     "after": "-0.0008",
@@ -19284,7 +19454,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0015",
                     "before_period": "2026-10",
                     "after": "-0.0016",
@@ -19296,7 +19466,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0049",
                     "before_period": "2026-10",
                     "after": "0.0048",
@@ -19308,7 +19478,7 @@
                     "group": "就业创造",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0032",
                     "before_period": "2026-10",
                     "after": "0.0032",
@@ -19333,7 +19503,7 @@
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 6
+                  "input_revised": 9
                 },
                 "coverage_only_factors": [],
                 "changes": [
@@ -19343,7 +19513,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0641",
                     "before_period": "2026-10",
                     "after": "-0.1285",
@@ -19355,7 +19525,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.795",
                     "before_period": "2026-10",
                     "after": "0.7307",
@@ -19367,11 +19537,23 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0012",
                     "before_period": "2026-10",
                     "after": "-0.0483",
                     "change_text": "0.0012(202610) -> -0.0483"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE",
+                    "description": "通胀-压力",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-1.2802",
+                    "before_period": "2026-10",
+                    "after": "-1.2767",
+                    "change_text": "-1.2802(202610) -> -1.2767"
                   },
                   {
                     "factor": "GROWTH_DEMAND_ORDERS",
@@ -19379,7 +19561,7 @@
                     "group": "增长-需求订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0328",
                     "before_period": "2026-10",
                     "after": "-0.0309",
@@ -19391,7 +19573,7 @@
                     "group": "增长-需求订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.3225",
                     "before_period": "2026-10",
                     "after": "0.3239",
@@ -19403,11 +19585,35 @@
                     "group": "增长-需求订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.1954",
                     "before_period": "2026-10",
                     "after": "0.1967",
                     "change_text": "0.1954(202610) -> 0.1967"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
+                    "description": "通胀压力长周期信号",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "0.481",
+                    "before_period": "2026-10",
+                    "after": "0.4822",
+                    "change_text": "0.481(202610) -> 0.4822"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
+                    "description": "通胀压力短周期信号",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "1.1428",
+                    "before_period": "2026-10",
+                    "after": "1.1438",
+                    "change_text": "1.1428(202610) -> 1.1438"
                   }
                 ]
               },
@@ -19455,22 +19661,22 @@
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.5825304429,
-                    "score_text": "58.3%",
+                    "score": 0.582397724,
+                    "score_text": "58.2%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.2862226797,
+                    "score": 0.28604719,
                     "score_text": "28.6%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.1312468774,
-                    "score_text": "13.1%",
+                    "score": 0.131555086,
+                    "score_text": "13.2%",
                     "css_class": "heating_up"
                   },
                   {
@@ -19486,7 +19692,7 @@
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 2
+                  "input_revised": 4
                 },
                 "coverage_only_factors": [],
                 "changes": [
@@ -19496,7 +19702,7 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "1.1485",
                     "before_period": "2026-10",
                     "after": "1.099",
@@ -19508,11 +19714,35 @@
                     "group": "增长-实体活动",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.0012",
                     "before_period": "2026-10",
                     "after": "-0.0483",
                     "change_text": "0.0012(202610) -> -0.0483"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE",
+                    "description": "通胀-压力",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-1.2802",
+                    "before_period": "2026-10",
+                    "after": "-1.2767",
+                    "change_text": "-1.2802(202610) -> -1.2767"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_DIFF_12M",
+                    "description": "通胀压力12个月变化",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.4575",
+                    "before_period": "2026-10",
+                    "after": "-0.4541",
+                    "change_text": "-0.4575(202610) -> -0.4541"
                   }
                 ]
               }
@@ -19520,10 +19750,10 @@
             "comparison_anchor_replayed": false
           }
         ],
-        "default_event_id": "2026-10__2026-12-15",
+        "default_event_id": "2026-10__2026-12-16",
         "eligibility_note": "",
         "lifecycle": {
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "state": "分歧",
           "state_css_class": "no_consensus",
           "evidence_mature": true,
@@ -20874,7 +21104,7 @@
           "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"e8b9b1b842f03beac7d4892410c99813f9a63a11edb934be1323eb1695c6c54a\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"7235a4fa4be225a2bf00da046a4cc71e0a87222f6a454cb88dfabad8ddfe29d5\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"6fe82e513e71e2eb859d62d26872962d895fcbcaf24947e8414c159426dfd2e4\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"3abc4bec2cd45db5b2e731d5b9ab3451096ed54ad907cc94e259c985f69fab83\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"445c06cb115d9d2b67296dbcd8d94f8731e95ae2\", \"git_dirty\": true}"
         },
         "latest_comparison_source": {
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "inputs": [
             {
               "model_key": "gmm",
@@ -21538,7 +21768,7 @@
               "factor": "PPICMM",
               "description": "PPI核心材料",
               "group": "成本压力",
-              "value": -0.0297526492448971,
+              "value": -0.0166882047500429,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21772,7 +22002,7 @@
               "factor": "WPSFD49207",
               "description": "PPI成品消费品",
               "group": "成本压力",
-              "value": -0.0203177440376034,
+              "value": -0.0197503184665883,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21781,7 +22011,7 @@
               "factor": "WPSFD49502",
               "description": "PPI成品资本设备",
               "group": "成本压力",
-              "value": -0.0281001578787503,
+              "value": -0.0271735286726677,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21790,7 +22020,7 @@
               "factor": "WPSID61",
               "description": "PPI中间材料",
               "group": "成本压力",
-              "value": -0.0197755371501138,
+              "value": -0.0190420790501386,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21799,7 +22029,7 @@
               "factor": "WPSID62",
               "description": "PPI中间能源品",
               "group": "成本压力",
-              "value": -0.0919412649320525,
+              "value": -0.0650415592824913,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21871,7 +22101,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": -1.2801797584332335,
+              "value": -1.2767231408195423,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21880,7 +22110,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": 0.4810425182228336,
+              "value": 0.4822019248706233,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21889,7 +22119,7 @@
               "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
               "description": "通胀压力短周期信号",
               "group": "通胀-压力",
-              "value": 1.14277780101626,
+              "value": 1.1437910735215069,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21952,7 +22182,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": -1.2801797584332335,
+              "value": -1.2767231408195423,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21961,7 +22191,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": 0.4810425182228336,
+              "value": 0.4822019248706233,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -21970,7 +22200,7 @@
               "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
               "description": "通胀压力短周期信号",
               "group": "通胀-压力",
-              "value": 1.14277780101626,
+              "value": 1.1437910735215069,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -22006,7 +22236,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": -1.2801797584332335,
+              "value": -1.2767231408195423,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -22015,7 +22245,7 @@
               "factor": "INFLATION_PRESSURE_DIFF_12M",
               "description": "通胀压力12个月变化",
               "group": "通胀-压力",
-              "value": -0.4575470342162204,
+              "value": -0.4540904166025292,
               "last_valid": "2026-10",
               "used_in_run": true
             },
@@ -22170,7 +22400,7 @@
           },
           "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
           "comparison_provenance": {
-            "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+            "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
             "git_dirty": true,
             "data_sources": [
               {
@@ -22181,26 +22411,26 @@
               {
                 "source": "macro_data_path:tcode_all_versions.csv",
                 "exists": true,
-                "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3"
+                "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3"
               },
               {
                 "source": "path:ES1_A_00_0_R_Index.csv",
                 "exists": true,
-                "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff"
+                "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7"
               },
               {
                 "source": "path:SFR1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698"
+                "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d"
               },
               {
                 "source": "path:TY1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9"
+                "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac"
               }
             ]
           },
-          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}"
+          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"05f77e83acb8a067a16b7dfb882653d68c63c48a\", \"git_dirty\": true}"
         }
       },
       "2026-11": {
@@ -22615,14 +22845,14 @@
             ]
           },
           {
-            "id": "2026-11__2026-12-15",
-            "as_of": "2026-12-15",
+            "id": "2026-11__2026-12-16",
+            "as_of": "2026-12-16",
             "target_month": "2026-11",
             "comparison_as_of": "2026-12-11",
             "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
-            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}",
+            "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"05f77e83acb8a067a16b7dfb882653d68c63c48a\", \"git_dirty\": true}",
             "comparison_provenance": {
-              "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+              "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
               "git_dirty": true,
               "data_sources": [
                 {
@@ -22633,58 +22863,58 @@
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "exists": true,
-                  "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3"
+                  "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3"
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "exists": true,
-                  "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff"
+                  "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7"
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698"
+                  "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d"
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "exists": true,
-                  "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9"
+                  "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac"
                 }
               ]
             },
             "comparison_provenance_changes": {
               "status": "changed",
-              "code_changed": false,
+              "code_changed": true,
               "git_commit_before": "687b54d9ecea6ed9350ec0da8742b7000141597e",
-              "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+              "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
               "git_dirty_before": true,
               "git_dirty": true,
               "data_source_changes": [
                 {
                   "source": "macro_data_path:tcode_all_versions.csv",
                   "before_sha256": "4ce38cda9fa3c563827e4ff44691cf28a44d783bc4d46a04e75724ce79b3838a",
-                  "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3",
+                  "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:ES1_A_00_0_R_Index.csv",
                   "before_sha256": "126b7d8b34f1fd5a334e3fa906b88eef42094391d20c5818eec2f7c3c1a59ce0",
-                  "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff",
+                  "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:SFR1_A_00_0_R_Comdty.csv",
                   "before_sha256": "83ddca39a1843ded6a8588a6c40e18d4cbcc92d2e2f87a13124482328dca3885",
-                  "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698",
+                  "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d",
                   "before_exists": true,
                   "exists": true
                 },
                 {
                   "source": "path:TY1_A_00_0_R_Comdty.csv",
                   "before_sha256": "079c39ee0ee01f19668c0149959b2733a13154aa23abf7a182e4178b38df3aa6",
-                  "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9",
+                  "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac",
                   "before_exists": true,
                   "exists": true
                 }
@@ -22697,35 +22927,35 @@
                 "state": "slow_growth",
                 "display": "放缓",
                 "css_class": "slow_growth",
-                "confidence": "0.46",
-                "coverage": "48/104",
+                "confidence": "0.44",
+                "coverage": "53/104",
                 "distribution": [
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.456310679645631,
-                    "score_text": "45.6%",
+                    "score": 0.4411764706,
+                    "score_text": "44.1%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.23300970872330096,
-                    "score_text": "23.3%",
+                    "score": 0.2352941176,
+                    "score_text": "23.5%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "stagflation",
                     "display": "滞胀",
-                    "score": 0.20388349512038834,
-                    "score_text": "20.4%",
+                    "score": 0.2254901961,
+                    "score_text": "22.5%",
                     "css_class": "stagflation"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.10679611651067959,
-                    "score_text": "10.7%",
+                    "score": 0.0980392157,
+                    "score_text": "9.8%",
                     "css_class": "heating_up"
                   }
                 ],
@@ -22779,15 +23009,15 @@
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.5258587837,
-                    "score_text": "52.6%",
+                    "score": 0.5342707329,
+                    "score_text": "53.4%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.4741412163,
-                    "score_text": "47.4%",
+                    "score": 0.4657292671,
+                    "score_text": "46.6%",
                     "css_class": "slow_growth"
                   },
                   {
@@ -22817,29 +23047,29 @@
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.5862894974744336,
-                    "score_text": "58.6%",
+                    "score": 0.5898549501666667,
+                    "score_text": "59.0%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.310150631981877,
-                    "score_text": "31.0%",
+                    "score": 0.30230191256666666,
+                    "score_text": "30.2%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "stagflation",
                     "display": "滞胀",
-                    "score": 0.06796116504012945,
-                    "score_text": "6.8%",
+                    "score": 0.07516339870000001,
+                    "score_text": "7.5%",
                     "css_class": "stagflation"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.03559870550355986,
-                    "score_text": "3.6%",
+                    "score": 0.032679738566666665,
+                    "score_text": "3.3%",
                     "css_class": "heating_up"
                   }
                 ],
@@ -22853,7 +23083,7 @@
               "sa_alex_full_ready": true,
               "counts": {
                 "gmm": {
-                  "available": 48,
+                  "available": 53,
                   "total": 104
                 },
                 "rule_based": {
@@ -22868,7 +23098,7 @@
             },
             "milestones": [],
             "reason_type": "概率 / 输入变化",
-            "reason": "本次模型结论未变，但底层模型输入发生变化；具体差异见下方。",
+            "reason": "本次模型结论未变，但四状态概率分布、输入覆盖度、底层模型输入发生变化；具体差异见下方。",
             "gmm_boundary": false,
             "input_change_models": [
               {
@@ -22880,7 +23110,7 @@
                 "has_previous": true,
                 "comparison_status": "comparable",
                 "coverage_before": "48/104",
-                "coverage": "48/104",
+                "coverage": "53/104",
                 "candidates_before": [
                   {
                     "state": "slow_growth",
@@ -22915,48 +23145,108 @@
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.456310679645631,
-                    "score_text": "45.6%",
+                    "score": 0.4411764706,
+                    "score_text": "44.1%",
                     "css_class": "slow_growth"
                   },
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.23300970872330096,
-                    "score_text": "23.3%",
+                    "score": 0.2352941176,
+                    "score_text": "23.5%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "stagflation",
                     "display": "滞胀",
-                    "score": 0.20388349512038834,
-                    "score_text": "20.4%",
+                    "score": 0.2254901961,
+                    "score_text": "22.5%",
                     "css_class": "stagflation"
                   },
                   {
                     "state": "heating_up",
                     "display": "过热",
-                    "score": 0.10679611651067959,
-                    "score_text": "10.7%",
+                    "score": 0.0980392157,
+                    "score_text": "9.8%",
                     "css_class": "heating_up"
                   }
                 ],
-                "probability_changed": false,
+                "probability_changed": true,
                 "input_comparison_available": true,
                 "change_counts": {
-                  "coverage_added": 0,
-                  "input_added": 0,
+                  "coverage_added": 5,
+                  "input_added": 5,
                   "input_revised": 3
                 },
                 "coverage_only_factors": [],
                 "changes": [
+                  {
+                    "factor": "PPICMM",
+                    "description": "PPI核心材料",
+                    "group": "成本压力",
+                    "change_type": "added",
+                    "change_type_label": "新增指标",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0298",
+                    "before_period": "2026-10",
+                    "after": "0.0128",
+                    "change_text": "-0.0298(202610) -> 0.0128"
+                  },
+                  {
+                    "factor": "WPSID62",
+                    "description": "PPI中间能源品",
+                    "group": "成本压力",
+                    "change_type": "added",
+                    "change_type_label": "新增指标",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0919",
+                    "before_period": "2026-10",
+                    "after": "-0.0624",
+                    "change_text": "-0.0919(202610) -> -0.0624"
+                  },
+                  {
+                    "factor": "WPSID61",
+                    "description": "PPI中间材料",
+                    "group": "成本压力",
+                    "change_type": "added",
+                    "change_type_label": "新增指标",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0198",
+                    "before_period": "2026-10",
+                    "after": "-0.0052",
+                    "change_text": "-0.0198(202610) -> -0.0052"
+                  },
+                  {
+                    "factor": "WPSFD49502",
+                    "description": "PPI成品资本设备",
+                    "group": "成本压力",
+                    "change_type": "added",
+                    "change_type_label": "新增指标",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0281",
+                    "before_period": "2026-10",
+                    "after": "-0.0323",
+                    "change_text": "-0.0281(202610) -> -0.0323"
+                  },
+                  {
+                    "factor": "WPSFD49207",
+                    "description": "PPI成品消费品",
+                    "group": "成本压力",
+                    "change_type": "added",
+                    "change_type_label": "新增指标",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.0203",
+                    "before_period": "2026-10",
+                    "after": "-0.024",
+                    "change_text": "-0.0203(202610) -> -0.024"
+                  },
                   {
                     "factor": "BUSLOANS",
                     "description": "商业贷款",
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.005",
                     "before_period": "2026-11",
                     "after": "-0.0033",
@@ -22968,7 +23258,7 @@
                     "group": "投资需求 / 企业订单",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "0.013",
                     "before_period": "2026-11",
                     "after": "0.0138",
@@ -22980,7 +23270,7 @@
                     "group": "信贷条件",
                     "change_type": "revised",
                     "change_type_label": "指标修正",
-                    "changed_as_of": "2026-12-15",
+                    "changed_as_of": "2026-12-16",
                     "before": "-0.0011",
                     "before_period": "2026-11",
                     "after": "-0.0003",
@@ -23005,10 +23295,47 @@
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 0
+                  "input_revised": 3
                 },
                 "coverage_only_factors": [],
-                "changes": []
+                "changes": [
+                  {
+                    "factor": "INFLATION_PRESSURE",
+                    "description": "通胀-压力",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-1.628",
+                    "before_period": "2026-11",
+                    "after": "-1.6556",
+                    "change_text": "-1.628(202611) -> -1.6556"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
+                    "description": "通胀压力短周期信号",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.4607",
+                    "before_period": "2026-11",
+                    "after": "-0.4691",
+                    "change_text": "-0.4607(202611) -> -0.4691"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
+                    "description": "通胀压力长周期信号",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-0.5036",
+                    "before_period": "2026-11",
+                    "after": "-0.5117",
+                    "change_text": "-0.5036(202611) -> -0.5117"
+                  }
+                ]
               },
               {
                 "model_key": "sa_alex_full",
@@ -23054,15 +23381,15 @@
                   {
                     "state": "goldilocks",
                     "display": "温和",
-                    "score": 0.5258587837,
-                    "score_text": "52.6%",
+                    "score": 0.5342707329,
+                    "score_text": "53.4%",
                     "css_class": "goldilocks"
                   },
                   {
                     "state": "slow_growth",
                     "display": "放缓",
-                    "score": 0.4741412163,
-                    "score_text": "47.4%",
+                    "score": 0.4657292671,
+                    "score_text": "46.6%",
                     "css_class": "slow_growth"
                   },
                   {
@@ -23080,24 +23407,49 @@
                     "css_class": "stagflation"
                   }
                 ],
-                "probability_changed": false,
+                "probability_changed": true,
                 "input_comparison_available": true,
                 "change_counts": {
                   "coverage_added": 0,
                   "input_added": 0,
-                  "input_revised": 0
+                  "input_revised": 2
                 },
                 "coverage_only_factors": [],
-                "changes": []
+                "changes": [
+                  {
+                    "factor": "INFLATION_PRESSURE",
+                    "description": "通胀-压力",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-1.628",
+                    "before_period": "2026-11",
+                    "after": "-1.6556",
+                    "change_text": "-1.628(202611) -> -1.6556"
+                  },
+                  {
+                    "factor": "INFLATION_PRESSURE_DIFF_12M",
+                    "description": "通胀压力12个月变化",
+                    "group": "通胀-压力",
+                    "change_type": "revised",
+                    "change_type_label": "指标修正",
+                    "changed_as_of": "2026-12-16",
+                    "before": "-2.0374",
+                    "before_period": "2026-11",
+                    "after": "-2.0649",
+                    "change_text": "-2.0374(202611) -> -2.0649"
+                  }
+                ]
               }
             ],
             "comparison_anchor_replayed": false
           }
         ],
-        "default_event_id": "2026-11__2026-12-15",
+        "default_event_id": "2026-11__2026-12-16",
         "eligibility_note": "轻量模型先行观察，GMM 尚未完全成熟。",
         "lifecycle": {
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "state": "温和",
           "state_css_class": "goldilocks",
           "evidence_mature": false,
@@ -23109,7 +23461,7 @@
             {
               "key": "gmm",
               "label": "GMM",
-              "value": "48/104"
+              "value": "53/104"
             },
             {
               "key": "rule_based",
@@ -24396,7 +24748,7 @@
           "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"4ce38cda9fa3c563827e4ff44691cf28a44d783bc4d46a04e75724ce79b3838a\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"126b7d8b34f1fd5a334e3fa906b88eef42094391d20c5818eec2f7c3c1a59ce0\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"83ddca39a1843ded6a8588a6c40e18d4cbcc92d2e2f87a13124482328dca3885\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"079c39ee0ee01f19668c0149959b2733a13154aa23abf7a182e4178b38df3aa6\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}"
         },
         "latest_comparison_source": {
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "inputs": [
             {
               "model_key": "gmm",
@@ -25060,8 +25412,8 @@
               "factor": "PPICMM",
               "description": "PPI核心材料",
               "group": "成本压力",
-              "value": -0.0297526492448971,
-              "last_valid": "2026-10",
+              "value": 0.0128489881825588,
+              "last_valid": "2026-11",
               "used_in_run": true
             },
             {
@@ -25294,8 +25646,8 @@
               "factor": "WPSFD49207",
               "description": "PPI成品消费品",
               "group": "成本压力",
-              "value": -0.0203177440376034,
-              "last_valid": "2026-10",
+              "value": -0.0240349806423516,
+              "last_valid": "2026-11",
               "used_in_run": true
             },
             {
@@ -25303,8 +25655,8 @@
               "factor": "WPSFD49502",
               "description": "PPI成品资本设备",
               "group": "成本压力",
-              "value": -0.0281001578787503,
-              "last_valid": "2026-10",
+              "value": -0.0323433764123484,
+              "last_valid": "2026-11",
               "used_in_run": true
             },
             {
@@ -25312,8 +25664,8 @@
               "factor": "WPSID61",
               "description": "PPI中间材料",
               "group": "成本压力",
-              "value": -0.0197755371501138,
-              "last_valid": "2026-10",
+              "value": -0.0051822919865021,
+              "last_valid": "2026-11",
               "used_in_run": true
             },
             {
@@ -25321,8 +25673,8 @@
               "factor": "WPSID62",
               "description": "PPI中间能源品",
               "group": "成本压力",
-              "value": -0.0919412649320525,
-              "last_valid": "2026-10",
+              "value": -0.0624313373386895,
+              "last_valid": "2026-11",
               "used_in_run": true
             },
             {
@@ -25393,7 +25745,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": -1.6280201539896746,
+              "value": -1.6555717748265897,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25402,7 +25754,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": -0.5035651302744921,
+              "value": -0.5116951984460986,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25411,7 +25763,7 @@
               "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
               "description": "通胀压力短周期信号",
               "group": "通胀-压力",
-              "value": -0.4607454560552848,
+              "value": -0.4691272595765253,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25474,7 +25826,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": -1.6280201539896746,
+              "value": -1.6555717748265897,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25483,7 +25835,7 @@
               "factor": "INFLATION_PRESSURE_LONG_SIGNAL",
               "description": "通胀压力长周期信号",
               "group": "通胀-压力",
-              "value": -0.5035651302744921,
+              "value": -0.5116951984460986,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25492,7 +25844,7 @@
               "factor": "INFLATION_PRESSURE_SHORT_SIGNAL",
               "description": "通胀压力短周期信号",
               "group": "通胀-压力",
-              "value": -0.4607454560552848,
+              "value": -0.4691272595765253,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25528,7 +25880,7 @@
               "factor": "INFLATION_PRESSURE",
               "description": "通胀-压力",
               "group": "通胀-压力",
-              "value": -1.6280201539896746,
+              "value": -1.6555717748265897,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25537,7 +25889,7 @@
               "factor": "INFLATION_PRESSURE_DIFF_12M",
               "description": "通胀压力12个月变化",
               "group": "通胀-压力",
-              "value": -2.037357028578368,
+              "value": -2.064908649415283,
               "last_valid": "2026-11",
               "used_in_run": true
             },
@@ -25586,6 +25938,7 @@
               "NDMANEMP",
               "OILPRICEx",
               "PAYEMS",
+              "PPICMM",
               "REALLN",
               "S&P 500",
               "S&P PE ratio",
@@ -25606,7 +25959,11 @@
               "USTPU",
               "USTRADE",
               "USWTRADE",
-              "VIXCLSx"
+              "VIXCLSx",
+              "WPSFD49207",
+              "WPSFD49502",
+              "WPSID61",
+              "WPSID62"
             ],
             "rule_based": [
               "GROWTH_REAL_ACTIVITY",
@@ -25635,7 +25992,7 @@
           },
           "comparison_signature": "{\"comparison_config\": \"us_report_tri_model.yaml\", \"model_window_summary\": {\"gmm\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"rule_based\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": null, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"sa_alex_full\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 12, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}, \"similarity\": {\"data_anchor_start\": \"1959-12-01\", \"first_predictable_date\": \"1963-12-31\", \"lookback_gap_months\": 1, \"min_train_window_months\": 24, \"train_window_start\": \"1962-01-31\"}}}",
           "comparison_provenance": {
-            "git_commit": "687b54d9ecea6ed9350ec0da8742b7000141597e",
+            "git_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
             "git_dirty": true,
             "data_sources": [
               {
@@ -25646,26 +26003,26 @@
               {
                 "source": "macro_data_path:tcode_all_versions.csv",
                 "exists": true,
-                "sha256": "edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3"
+                "sha256": "01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3"
               },
               {
                 "source": "path:ES1_A_00_0_R_Index.csv",
                 "exists": true,
-                "sha256": "61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff"
+                "sha256": "3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7"
               },
               {
                 "source": "path:SFR1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698"
+                "sha256": "8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d"
               },
               {
                 "source": "path:TY1_A_00_0_R_Comdty.csv",
                 "exists": true,
-                "sha256": "7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9"
+                "sha256": "aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac"
               }
             ]
           },
-          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"edd4836cbbcfdaf78ba42bc3b6a79cd562c032672e5b2261dc98bdc4555302a3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"61fc9abedb728d58a58184b244f405073e3b18bf2b8e5b58ecdd78a3ebfe66ff\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"a63134e4b6b127d11cc06fd64e06379b79dab85432686f320b1b6dd32bd5b698\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"7c1780ef6e8ab42539804df4cb50292aafda0119bb8f99ffefe64b4f426ed7c9\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"687b54d9ecea6ed9350ec0da8742b7000141597e\", \"git_dirty\": true}"
+          "comparison_provenance_signature": "{\"data_sources\": [{\"exists\": false, \"sha256\": \"\", \"source\": \"label_path:nber_recession_monthly.csv\"}, {\"exists\": true, \"sha256\": \"01d8091276ca4144ec67513e6e3b47fd8846c3b87ece5ca905c3d25d8992ebd3\", \"source\": \"macro_data_path:tcode_all_versions.csv\"}, {\"exists\": true, \"sha256\": \"3ad9f19f6389682599cac6be197717d5fcdc0e99cf055ec89e55e1872eb1e1b7\", \"source\": \"path:ES1_A_00_0_R_Index.csv\"}, {\"exists\": true, \"sha256\": \"8a0436bf1c46ca6e4b8b6ebbf3cafbf7f6dba73f30c1e6bf2e48932d5338be7d\", \"source\": \"path:SFR1_A_00_0_R_Comdty.csv\"}, {\"exists\": true, \"sha256\": \"aebb93f34467a87ef81099031ba2fe11aba434b12331ae2dae50750ac69e96ac\", \"source\": \"path:TY1_A_00_0_R_Comdty.csv\"}], \"git_commit\": \"05f77e83acb8a067a16b7dfb882653d68c63c48a\", \"git_dirty\": true}"
         }
       }
     }
