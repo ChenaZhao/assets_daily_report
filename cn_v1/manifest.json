@@ -3,7 +3,7 @@
   "model_id": "cn_v1",
   "contract_version": "0.8-candidate",
   "rule_version": "cn_v1_candidate_b_0_8",
-  "source_commit": "05f77e83acb8a067a16b7dfb882653d68c63c48a",
+  "source_commit": "714c390dd8a19ff9a3f0f9535fd2f5bdaae35b59",
   "method_contract": {
     "ordinary_direction_formula": "component_direction_score = level_score",
     "side_score_role": "audit_only_zero_direction_weight",
@@ -180,8 +180,8 @@
     "start": "2020-01-31",
     "end": "2026-11-30"
   },
-  "as_of_cutoff": "2026-12-15",
-  "run_date": "2026-12-16",
+  "as_of_cutoff": "2026-12-16",
+  "run_date": "2026-12-17",
   "availability_convention": "current_snapshot_no_vintage",
   "data_policy": "current_snapshot_history_not_pit_or_true_vintage",
   "turning_event_ledger": {
@@ -233,42 +233,42 @@
     "g1_full_form": "2020-09-30"
   },
   "latest_date": "2026-11-30",
-  "latest_label": "cn_v1.data_insufficient",
-  "latest_primary_label": "cn_v1.data_insufficient",
+  "latest_label": "cn_v1.growth_weak_inflation_low",
+  "latest_primary_label": "cn_v1.growth_weak_inflation_low",
   "reader_source": {
     "path": "/home/runner/work/_temp/cn_v0_model",
-    "as_of_date": "2026-12-15",
+    "as_of_date": "2026-12-16",
     "manifest": {
       "path": "manifest.json",
-      "sha256": "dc1edaa09b78b2ea34639bcee5a3d185228a66c35507ecb83bfbc82207f86db5",
-      "bytes": 1205
+      "sha256": "0e2f869247b86b499fb251a2c3f34457c508f721d7b1a44a7d2d553567065684",
+      "bytes": 1268
     },
     "model_output": {
       "path": "cn_v0_model_output.csv",
-      "sha256": "f6245eb5c3f2a065b0b7d0c19fcf3874b406e4fae4173757e1274cd12e56b178",
-      "bytes": 270196
+      "sha256": "ab01e811238b8128eb65fab74c0ae417486e6a991087f071487671eb2bef4010",
+      "bytes": 270168
     }
   },
   "artifacts": {
     "input_panel": {
       "path": "cn_v1_input_panel.csv",
-      "sha256": "db196a2fce86f9f69805cb987461b27b2e8d4fdfba669f74960ee66d1a7ae70a",
-      "bytes": 25198
+      "sha256": "7a3215d35e6ab9d21b1f076f0dfce148bafd7d31dce08393f6a1503980b31231",
+      "bytes": 25268
     },
     "component_panel": {
       "path": "cn_v1_component_panel.csv",
-      "sha256": "1fc5a6a670bd8ff73c2b956d1cee71d6bf154f4ea60f4b424762fc075b6888c3",
-      "bytes": 224078
+      "sha256": "285fc88bd1c9d9ff8f250c7cdc8ec94c40a12663af7aadd79f288a72bfd5115d",
+      "bytes": 225012
     },
     "model_output": {
       "path": "cn_v1_model_output.csv",
-      "sha256": "b324e9beb71773b82b539c6885023a5135ab29bc9646ae78659c8fdb687d8aff",
-      "bytes": 288718
+      "sha256": "bd19a141d708bdfa348239573eb701c7f93c8bcb8e3f203c0e12629123aaa3af",
+      "bytes": 289662
     },
     "model_recent": {
       "path": "cn_v1_model_recent.csv",
-      "sha256": "1f4cd804c5a8f47568a7bade1a277d82fc23ba06f3a9b12e4291b9657595f2cc",
-      "bytes": 46733
+      "sha256": "8cb5ebe3dd2620c7892140aa39964fb90670d79c5dae2c1540e9dc0569e6de52",
+      "bytes": 47677
     },
     "turning_event_ledger": {
       "path": "cn_v1_turning_event_ledger.csv",
@@ -282,13 +282,13 @@
     },
     "state_snapshot": {
       "path": "cn_v1_state.snapshot.json",
-      "sha256": "f593daa86ae01b2b37bfc3cf6bb09847c72f63cfc92683eeb8022867cd5fb092",
-      "bytes": 1299793
+      "sha256": "7c0c801ae5b39766432e5a35aab5a909528da831bd50778b968d4764a7211c8a",
+      "bytes": 1349343
     },
     "state_html": {
       "path": "cn_v1_state.html",
-      "sha256": "4065ef4382d0eacaeeb7627fa0d9e51d9f83fc5cae83e63c2b04ffcb566bb1d8",
-      "bytes": 380253
+      "sha256": "1a2dc991deeffc58da4674aee0f92c376a099905a7d80c1d81494da58b34aa15",
+      "bytes": 388233
     }
   }
 }
