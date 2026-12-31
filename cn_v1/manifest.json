@@ -181,7 +181,7 @@
     "end": "2026-11-30"
   },
   "as_of_cutoff": "2026-12-30",
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "availability_convention": "current_snapshot_no_vintage",
   "data_policy": "current_snapshot_history_not_pit_or_true_vintage",
   "turning_event_ledger": {
@@ -282,12 +282,12 @@
     },
     "state_snapshot": {
       "path": "cn_v1_state.snapshot.json",
-      "sha256": "d7c6b0a12ba1d1b81f0316c4b730a6a944baf2cf5311e3d8a65051617eb673a6",
+      "sha256": "c5faadfba1f402e3c84d5274423bd97275fde465145e6cc5ffbbff0ef4df8d2e",
       "bytes": 1097578
     },
     "state_html": {
       "path": "cn_v1_state.html",
-      "sha256": "6c6fa244caf7633769be6ee237819b8c9d7d8bfa1d4336d0f547d5be1bcbeb19",
+      "sha256": "e919ed5c011c889bb465ec519717275d897642425c150d70cf5d8b7aceaa8340",
       "bytes": 307549
     }
   }
