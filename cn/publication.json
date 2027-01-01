@@ -1,6 +1,6 @@
 {
   "schema_version": "cn_version_publication_v1",
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "data_cutoff": "2026-12-30",
   "v0": {
     "published_this_run": false,
